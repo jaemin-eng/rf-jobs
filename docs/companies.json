@@ -1,22 +1,18 @@
 {
-"updated": "2026-11-28T18:55:44+00:00",
+"updated": "2026-11-29T19:17:07+00:00",
 "companies": [
 {
 "name": "Lockheed Martin",
 "group": "방산",
-"status": "ok",
-"via": "eightfold",
-"source": "{\"host\": \"lockheedmartin.eightfold.ai\", \"domain\": \"lockheedmartin.com\"}",
-"count": 113,
-"seconds": 386,
-"in_metro": 18,
-"other_locations": [
-"Fort Worth, TX",
-"Colorado Springs, CO",
-"Littleton, CO",
-"Marietta, GA"
-],
-"listed": 29,
+"status": "fail",
+"via": "",
+"source": "",
+"count": 0,
+"error": "eightfold: Eightfold pcsx HTTP 429, v2 HTTP 403",
+"seconds": 307,
+"in_metro": 0,
+"other_locations": [],
+"listed": 28,
 "link": "https://lockheedmartin.eightfold.ai/careers"
 },
 {
@@ -27,7 +23,7 @@
 "source": "",
 "count": 0,
 "error": "workday: Workday HTTP 429",
-"seconds": 0,
+"seconds": 3,
 "in_metro": 0,
 "other_locations": [],
 "listed": 85,
@@ -40,7 +36,7 @@
 "via": "eightfold",
 "source": "{\"host\": \"jobs.northropgrumman.com\", \"domain\": \"ngc.com\"}",
 "count": 82,
-"seconds": 271,
+"seconds": 332,
 "in_metro": 48,
 "other_locations": [
 "Clearfield, Utah",
@@ -76,7 +72,7 @@
 "source": "",
 "count": 0,
 "error": "workday: Workday HTTP 429",
-"seconds": 0,
+"seconds": 3,
 "in_metro": 0,
 "other_locations": [],
 "listed": 3,
@@ -89,15 +85,15 @@
 "via": "phenom",
 "source": "https://jobs.baesystems.com/global/en",
 "count": 20,
-"seconds": 359,
+"seconds": 360,
 "in_metro": 12,
 "other_locations": [
-"Westminster, Colorado",
 "Austin, Texas",
-"Broomfield, Colorado",
-"Wayne, New Jersey"
+"Westminster, Colorado",
+"Wayne, New Jersey",
+"Broomfield, Colorado"
 ],
-"listed": 52,
+"listed": 51,
 "link": "https://jobs.baesystems.com/global/en"
 },
 {
@@ -126,7 +122,7 @@
 "source": "",
 "count": 0,
 "error": "workday: Workday HTTP 429",
-"seconds": 3,
+"seconds": 0,
 "in_metro": 0,
 "other_locations": [],
 "listed": 0,
@@ -139,7 +135,7 @@
 "via": "successfactors",
 "source": "https://jobs.hii-tsd.com",
 "count": 19,
-"seconds": 21,
+"seconds": 24,
 "in_metro": 6,
 "other_locations": [
 "Syracuse, NY, New York",
@@ -158,7 +154,7 @@
 "source": "",
 "count": 0,
 "error": "채용 시스템을 찾지 못함",
-"seconds": 11,
+"seconds": 8,
 "in_metro": 0,
 "other_locations": [],
 "listed": 0,
@@ -171,7 +167,7 @@
 "via": "successfactors",
 "source": "https://careers.leonardodrs.com",
 "count": 8,
-"seconds": 21,
+"seconds": 24,
 "in_metro": 7,
 "other_locations": [
 "Largo, FL, US, 33773"
@@ -215,7 +211,7 @@
 "source": "",
 "count": 0,
 "error": "workday: Workday HTTP 429",
-"seconds": 6,
+"seconds": 3,
 "in_metro": 0,
 "other_locations": [],
 "listed": 17,
@@ -242,15 +238,15 @@
 "via": "eightfold",
 "source": "{\"host\": \"caci.eightfold.ai\", \"domain\": \"caci.com\"}",
 "count": 32,
-"seconds": 79,
+"seconds": 78,
 "in_metro": 18,
 "other_locations": [
 "Colorado Springs, CO",
 "Albuquerque, NM",
 "Portsmouth, VA",
-"Melbourne, FL"
+"Windsor Mill, MD"
 ],
-"listed": 19,
+"listed": 18,
 "link": "https://caci.eightfold.ai/careers"
 },
 {
@@ -288,7 +284,7 @@
 "via": "icims",
 "source": "https://careers-peraton.icims.com",
 "count": 13,
-"seconds": 24,
+"seconds": 27,
 "in_metro": 7,
 "other_locations": [
 "Wallops Island, VA",
@@ -321,10 +317,10 @@
 "source": "",
 "count": 0,
 "error": "workday: Workday HTTP 429; workday: Workday HTTP 429",
-"seconds": 6,
+"seconds": 9,
 "in_metro": 0,
 "other_locations": [],
-"listed": 11,
+"listed": 10,
 "link": "https://www.amentum.com/careers/"
 },
 {
@@ -334,7 +330,7 @@
 "via": "jibe",
 "source": "https://careers.gov2x.com",
 "count": 3,
-"seconds": 21,
+"seconds": 22,
 "in_metro": 2,
 "other_locations": [
 "Kuwait City"
@@ -350,7 +346,7 @@
 "source": "",
 "count": 0,
 "error": "채용 시스템을 찾지 못함",
-"seconds": 6,
+"seconds": 3,
 "in_metro": 0,
 "other_locations": [],
 "listed": 17,
@@ -364,7 +360,7 @@
 "source": "",
 "count": 0,
 "error": "채용 시스템을 찾지 못함",
-"seconds": 0,
+"seconds": 2,
 "in_metro": 0,
 "other_locations": [],
 "listed": 0,
@@ -378,7 +374,7 @@
 "source": "",
 "count": 0,
 "error": "workday: Workday HTTP 429",
-"seconds": 12,
+"seconds": 9,
 "in_metro": 0,
 "other_locations": [],
 "listed": 0,
@@ -434,7 +430,7 @@
 "via": "jibe",
 "source": "https://jobs.echostar.com",
 "count": 0,
-"seconds": 21,
+"seconds": 19,
 "in_metro": 0,
 "other_locations": [],
 "listed": 0,
@@ -447,7 +443,7 @@
 "via": "successfactors",
 "source": "https://careers.sessd.com",
 "count": 1,
-"seconds": 16,
+"seconds": 15,
 "in_metro": 1,
 "other_locations": [],
 "listed": 1,
@@ -523,7 +519,7 @@
 "source": "",
 "count": 0,
 "error": "workday: Workday HTTP 429",
-"seconds": 56,
+"seconds": 53,
 "in_metro": 0,
 "other_locations": [],
 "listed": 6,
@@ -589,7 +585,7 @@
 "source": "",
 "count": 0,
 "error": "greenhouse: Greenhouse HTTP 404; ashby: Ashby HTTP 404; lever: Lever HTTP 404",
-"seconds": 1,
+"seconds": 3,
 "in_metro": 0,
 "other_locations": [],
 "listed": 0,
@@ -657,8 +653,8 @@
 "status": "ok",
 "via": "jobsyn",
 "source": "sandia.jobs",
-"count": 4,
-"seconds": 17,
+"count": 3,
+"seconds": 16,
 "in_metro": 0,
 "other_locations": [
 "Albuquerque, NM"
@@ -674,7 +670,7 @@
 "source": "",
 "count": 0,
 "error": "workday: Workday HTTP 429",
-"seconds": 6,
+"seconds": 9,
 "in_metro": 0,
 "other_locations": [],
 "listed": 9,
@@ -687,12 +683,12 @@
 "via": "phenom",
 "source": "https://careers.mitre.org/us/en",
 "count": 14,
-"seconds": 362,
+"seconds": 364,
 "in_metro": 11,
 "other_locations": [
-"Boulder, Colorado",
+"El Segundo, California",
 "Colorado Springs, Colorado",
-"El Segundo, California"
+"Boulder, Colorado"
 ],
 "listed": 18,
 "link": "https://careers.mitre.org/us/en"
@@ -719,7 +715,7 @@
 "source": "",
 "count": 0,
 "error": "workday: Workday HTTP 429",
-"seconds": 6,
+"seconds": 3,
 "in_metro": 0,
 "other_locations": [],
 "listed": 13,
@@ -778,7 +774,7 @@
 "source": "",
 "count": 0,
 "error": "채용 시스템을 찾지 못함",
-"seconds": 4,
+"seconds": 0,
 "in_metro": 0,
 "other_locations": [],
 "listed": 0,
@@ -803,8 +799,8 @@
 "status": "ok",
 "via": "apple",
 "source": "true",
-"count": 80,
-"seconds": 69,
+"count": 78,
+"seconds": 72,
 "in_metro": 6,
 "other_locations": [
 "Waltham",
@@ -822,13 +818,13 @@
 "via": "eightfold",
 "source": "{\"host\": \"careers.qualcomm.com\", \"domain\": \"qualcomm.com\"}",
 "count": 58,
-"seconds": 195,
+"seconds": 360,
 "in_metro": 25,
 "other_locations": [
 "Boulder, Colorado",
 "Hyderabad, Telangāna, India",
-"Hsinchu City, Taiwan",
-"Singapore, Central Singapore, Singapore"
+"Tijuana, Baja California, Mexico",
+"Hsinchu City, Taiwan"
 ],
 "listed": 44,
 "link": "https://careers.qualcomm.com/careers"

@@ -1,33 +1,30 @@
-# 새 RF/Antenna/EMC 공고 — 2026-12-03 13:25
+# 새 RF/Antenna/EMC 공고 — 2026-12-04 19:51
 
-총 **10건**
+총 **7건**
 
 ## Boston (1)
 
 | 게시일 | 직무 | 회사 | 위치 | 출처 | 비고 |
 |---|---|---|---|---|---|
-| 2026-11-30 | [Radio Frequency Engineer](https://www.jobleads.com/us/job/radio-frequency-engineer--boston--ea8c72961a0fcbe8d972e13b9dea08002) | Gabriele & Company | Boston, MA | JSearch/JobLeads | 🔐 클리어런스 |
+| 2026-12-04 | [Senior Systems Engineer - Radar and Sensor Systems](https://www.adzuna.com/land/ad/5989638135?se=sAtEKhrw8RGIcuhQ5mYYug&utm_medium=api&utm_source=d677d981&v=AA691074F436098D8D73D585392D9DC8E31A7C80) | RTX / Raytheon | Reading, Middlesex County, Massachusetts | Adzuna | 🔐 클리어런스 |
 
 ## SF Bay Area (3)
 
 | 게시일 | 직무 | 회사 | 위치 | 출처 | 비고 |
 |---|---|---|---|---|---|
-| 2026-12-03 | [RF Integrity Engineer](https://www.adzuna.com/details/5987464576?utm_medium=api&utm_source=d677d981) | Apple | Santa Clara, Santa Clara County, California | Adzuna |  |
-| 2026-12-02 | [Account Manager (mmWave and BFIC)](https://www.adzuna.com/land/ad/5987159619?se=3hHBkhrv8RGCA4BXSOeLmA&utm_medium=api&utm_source=d677d981&v=89BB00B6BC5BEDD101D1EBBA762ECB6AC43FEB69) | Liberty Personnel Services, Inc | San Jose, Santa Clara County, California | Adzuna |  |
-| 2026-12-01 | [Wireless Engineer](https://www.linkedin.com/jobs/view/wireless-engineer-at-harvey-nash-4496628186) | Harvey Nash | Newark, CA | JSearch/LinkedIn |  |
+| 2026-12-04 | [RF Design Engineer – Next-Gen Wireless](https://www.adzuna.com/details/5989272229?utm_medium=api&utm_source=d677d981) | Apple | Monte Vista, Santa Clara County, California | Adzuna |  |
+| 2026-12-03 | [Wireless System Engineer (Ranging and Sensing)](https://www.adzuna.com/details/5987592122?utm_medium=api&utm_source=d677d981) | Apple | Sunnyvale, Santa Clara County, California | Adzuna |  |
+| 2026-12-03 | [Senior RF Engineer (Level III) - TS/SCI clearance](https://lockheedmartin.eightfold.ai/careers/job/996478308210) | Lockheed Martin | Sunnyvale, CA / Littleton, CO | 회사/eightfold | 🔐 클리어런스 |
 
-## San Diego (3)
-
-| 게시일 | 직무 | 회사 | 위치 | 출처 | 비고 |
-|---|---|---|---|---|---|
-| 2026-12-03 | [Principal/ Sr. Principal Electronics Engineer - Communications (Modem / Antenna)](https://jobs.northropgrumman.com/careers/job/1340075364667) | Northrop Grumman | San Diego, California | 회사/eightfold |  |
-| 2026-12-01 | [Plasma Antenna Modeling Engineer — Part-Time](https://www.learn4good.com/jobs/san-diego/california/engineering/5681368138/e/) | Red Cell | San Diego, CA | JSearch/Learn4Good |  |
-| 2026-11-30 | [LEO Antenna Systems Engineer: RF, Beams & Arrays](https://www.learn4good.com/jobs/san-diego/california/engineering/5677883341/e/) | Amazon | San Diego, CA | JSearch/Learn4Good |  |
-
-## Washington DC (3)
+## San Diego (1)
 
 | 게시일 | 직무 | 회사 | 위치 | 출처 | 비고 |
 |---|---|---|---|---|---|
-| 2026-12-03 | [Electromagnetics Subject Matter Expert](https://www.adzuna.com/details/5987563226?utm_medium=api&utm_source=d677d981) | SAIC | Chantilly, Fairfax County, Virginia | Adzuna |  |
-| 2026-12-02 | [Antenna Systems & Hardware Engineer](https://jobs.womenforhire.com/job/usa/washington-dc/antenna-systems-hardware-engineer-850529/) | Johns Hopkins APL | Washington, DC | JSearch/Women For Hire- Job Board | 🔐 클리어런스 |
-| 2026-11-26 | [Systems Development Engineer, Antenna System Validation, Amazon Leo](https://jooble.org/jdp/186376829394922716) | Amazon | Washington, DC | JSearch/Jooble | 🔐 클리어런스 |
+| 2026-12-04 | [Staff RFIC Design Engineer](https://careers.qualcomm.com/careers/job/446719393775) | Qualcomm | San Diego, California | 회사/eightfold |  |
+
+## Washington DC (2)
+
+| 게시일 | 직무 | 회사 | 위치 | 출처 | 비고 |
+|---|---|---|---|---|---|
+| 2026-12-03 | [Electromagnetic Warfare (EW) SME (RF Engineer)](https://www.adzuna.com/land/ad/5987980629?se=TL86Phrw8RGd66TepZIIPg&utm_medium=api&utm_source=d677d981&v=12C5A894BFFABA22F7BFA78FF945F074633F3A38) | HII Mission Technologies | Washington, D.C., US | Adzuna | 🔐 클리어런스 |
+|  | [External Job Posting Title Expert-Level Synthetic Aperture Radar (SAR) Integration Engineer](https://careers-peraton.icims.com/jobs/179719/expert-level-synthetic-aperture-radar-%28sar%29-integration-engineer/job) | Peraton | Beltsville, MD | 회사/icims |  |

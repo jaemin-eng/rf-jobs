@@ -1,21 +1,30 @@
-# 새 RF/Antenna/EMC 공고 — 2026-12-06 19:19
+# 새 RF/Antenna/EMC 공고 — 2026-12-08 00:40
 
-총 **8건**
+총 **7건**
 
-## Boston (5)
-
-| 게시일 | 직무 | 회사 | 위치 | 출처 | 비고 |
-|---|---|---|---|---|---|
-| 2026-11-26 | [Radar Digital Product Line (RDPL) Product Owner](https://www.adzuna.com/details/5980245260?utm_medium=api&utm_source=d677d981) | RTX / Raytheon | Woburn, Middlesex County, Massachusetts | Adzuna | 🔐 클리어런스 |
-| 2026-11-26 | [Wireless Design Verification Engineer](https://www.adzuna.com/details/5979981125?utm_medium=api&utm_source=d677d981) | Apple | Waltham, Middlesex County, Massachusetts | Adzuna |  |
-|  | [Microwave Hybrid Manufacturing Engineer / Flexible Schedules](https://www.jobleads.com/us/job/microwave-hybrid-manufacturing-engineer-flexible-schedules--chelmsford--efd8d52209a9e5d236e6421b87a3a8277) | Lockheed Martin | Chelmsford, MA | JSearch/JobLeads |  |
-|  | [Senior RF & Microwave Automated Test Systems Engineer](https://www.jobleads.com/us/job/senior-rf-microwave-automated-test-systems-engineer--lowell--e134eda25a804ac5725fbe552fa706e36) | Top Workforce Solutions | Lowell, MA | JSearch/JobLeads |  |
-|  | [Secret-Cleared RF Hardware Test & Production Engineer](https://www.jobleads.com/us/job/secret-cleared-rf-hardware-test-production-engineer--chelmsford--e00f8cb33e4b44f6ae6dcd09c1d58befc) | PGS Worldwide | Chelmsford, MA | JSearch/JobLeads |  |
-
-## San Diego (3)
+## Boston (3)
 
 | 게시일 | 직무 | 회사 | 위치 | 출처 | 비고 |
 |---|---|---|---|---|---|
-| 2026-12-06 | [Wireless/Antenna Engineering Program Manager](https://www.adzuna.com/details/5992483138?utm_medium=api&utm_source=d677d981) | Apple | Rancho Bernardo, San Diego County, California | Adzuna |  |
-| 2026-12-06 | [Wireless PHY Systems Engineer](https://www.adzuna.com/details/5992352408?utm_medium=api&utm_source=d677d981) | Apple | Rancho Bernardo, San Diego County, California | Adzuna |  |
-|  | [Entry-Level RF Design Engineer — RSU Eligible (San Diego)](https://www.jobleads.com/us/job/entry-level-rf-design-engineer-rsu-eligible-san-diego--san-diego--ee98b9b4d03e45b19510414649d9be4fa) | MACOM | San Diego, CA | JSearch/JobLeads |  |
+| 2026-12-07 | [Principal Electrical Engineer - Radar Computing and Network System Design](https://www.adzuna.com/details/5993491327?utm_medium=api&utm_source=d677d981) | RTX / Raytheon | Tewksbury, Middlesex County, Massachusetts | Adzuna | 🔐 클리어런스 |
+|  | [HF RF Radar Hardware Engineer (Asst Staff)](https://careers.ll.mit.edu/job/Lexington-HF-RF-Radar-Hardware-Engineer-%28Asst-Staff%29-MA-02420/1456588800/) | MIT Lincoln Laboratory | Lexington, MA | 회사/successfactors |  |
+|  | [HF RF Radar Hardware Engineer (Assoc Staff)](https://careers.ll.mit.edu/job/Lexington-HF-RF-Radar-Hardware-Engineer-%28Assoc-Staff%29-MA-02420/1456590500/) | MIT Lincoln Laboratory | Lexington, MA | 회사/successfactors |  |
+
+## SF Bay Area (1)
+
+| 게시일 | 직무 | 회사 | 위치 | 출처 | 비고 |
+|---|---|---|---|---|---|
+| 2026-12-07 | [Senior RF Engineer (Level III)](https://lockheedmartin.eightfold.ai/careers/job/996478310693) | Lockheed Martin | Sunnyvale, CA | 회사/eightfold |  |
+
+## San Diego (1)
+
+| 게시일 | 직무 | 회사 | 위치 | 출처 | 비고 |
+|---|---|---|---|---|---|
+| 2026-12-07 | [Cellular RF Firmware DevOps Engineer](https://www.adzuna.com/details/5993268422?utm_medium=api&utm_source=d677d981) | Apple | San Diego, San Diego County, California | Adzuna |  |
+
+## Washington DC (2)
+
+| 게시일 | 직무 | 회사 | 위치 | 출처 | 비고 |
+|---|---|---|---|---|---|
+| 2026-12-07 | [Systems Engineer](https://www.usajobs.gov:443/job/894894000) | National Security Agency/Central Security Service | Fort Meade, Maryland | USAJOBS | 🇺🇸 연방정부 |
+| 2026-12-07 | [Computer Scientist (Cybersecurity)](https://www.usajobs.gov:443/job/895383600) | National Oceanic and Atmospheric Administration | Washington, District of Columbia | USAJOBS | 🇺🇸 연방정부 |

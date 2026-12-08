@@ -1,6 +1,42 @@
 {
-"updated": "2026-12-08T00:40:03+00:00",
+"updated": "2026-12-08T22:29:37+00:00",
 "jobs": [
+{
+"id": "wirelesssocrfbringupcharacterizationengineer|apple|sandiego",
+"title": "Wireless SoC RF Bring-Up & Characterization Engineer",
+"company": "Apple",
+"location": "San Diego, CA",
+"metro": "San Diego",
+"url": "https://www.jobleads.com/us/job/wireless-soc-rf-bring-up-characterization-engineer--san-diego--e1def646756987f943b5471bb3941924d",
+"posted": "2026-12-08",
+"sources": [
+"JSearch/JobLeads"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-08",
+"last_seen": "2026-12-08",
+"group": "RF·통신",
+"company_key": "Apple"
+},
+{
+"id": "rfengineerii|muonspace|sfbayarea",
+"title": "RF Engineer II",
+"company": "Muon Space",
+"location": "Campbell, Santa Clara County, California",
+"metro": "SF Bay Area",
+"url": "https://www.adzuna.com/land/ad/5994890910?se=xIJ0rlTz8RGQ_dNvClMZTQ&utm_medium=api&utm_source=d677d981&v=919100345BDBC2A59D2C0A2749878CA0F09D56A4",
+"posted": "2026-12-08",
+"sources": [
+"Adzuna"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-08",
+"last_seen": "2026-12-08",
+"group": "",
+"company_key": null
+},
 {
 "id": "systemsengineer|nationalsecu|washingtondc",
 "title": "Systems Engineer",
@@ -84,8 +120,9 @@
 "location": "Lexington, MA",
 "metro": "Boston",
 "url": "https://careers.ll.mit.edu/job/Lexington-HF-RF-Radar-Hardware-Engineer-%28Asst-Staff%29-MA-02420/1456588800/",
-"posted": "",
+"posted": "2026-12-07",
 "sources": [
+"Adzuna",
 "회사/successfactors"
 ],
 "flags": [],
@@ -102,6 +139,301 @@
 "location": "Lexington, MA",
 "metro": "Boston",
 "url": "https://careers.ll.mit.edu/job/Lexington-HF-RF-Radar-Hardware-Engineer-%28Assoc-Staff%29-MA-02420/1456590500/",
+"posted": "2026-12-07",
+"sources": [
+"Adzuna",
+"회사/successfactors"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-08",
+"last_seen": "2026-12-08",
+"group": "연구소",
+"company_key": "MIT Lincoln Laboratory"
+},
+{
+"id": "seniorrfewengineerandexportpolicysme|everforthecs|washingtondc",
+"title": "Sr. RF/EW Engineer and Export Policy SME",
+"company": "Everforth ECS",
+"location": "Washington, DC",
+"metro": "Washington DC",
+"url": "https://www.indeed.com/viewjob?jk=b524607160bce732",
+"posted": "2026-12-07",
+"sources": [
+"JSearch/Indeed"
+],
+"flags": [
+"🔐 클리어런스"
+],
+"remote": false,
+"first_seen": "2026-12-08",
+"last_seen": "2026-12-08",
+"group": "",
+"company_key": null
+},
+{
+"id": "seniorrfewengineerandexportpolicysmejobs|ecs|washingtondc",
+"title": "Sr. RF/EW Engineer and Export Policy SME Jobs",
+"company": "ECS",
+"location": "Washington, DC",
+"metro": "Washington DC",
+"url": "https://www.clearancejobs.com/jobs/9366887/sr-rfew-engineer-and-export-policy-sme",
+"posted": "2026-12-07",
+"sources": [
+"JSearch/Clearance Jobs"
+],
+"flags": [
+"🔐 클리어런스"
+],
+"remote": false,
+"first_seen": "2026-12-08",
+"last_seen": "2026-12-08",
+"group": "",
+"company_key": null
+},
+{
+"id": "seniorsatelliterf|spacex|washingtondc",
+"title": "Senior Satellite RF",
+"company": "SpaceX",
+"location": "Washington, DC",
+"metro": "Washington DC",
+"url": "https://us.trabajo.org/job-2480-a09f4406154f99650e581c667866891e",
+"posted": "2026-12-06",
+"sources": [
+"JSearch/Trabajo.org"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-08",
+"last_seen": "2026-12-08",
+"group": "RF·통신",
+"company_key": "SpaceX"
+},
+{
+"id": "seniorrfradarengineerdodsecretclearancematlab|envisioneeri|washingtondc",
+"title": "Senior RF​/Radar Engineer – DoD Secret Clearance, MATLAB",
+"company": "Envisioneering, Inc.",
+"location": "Washington, DC",
+"metro": "Washington DC",
+"url": "https://www.learn4good.com/jobs/washington/district-of-columbia/engineering/5709533145/e/",
+"posted": "2026-12-06",
+"sources": [
+"JSearch/Learn4Good"
+],
+"flags": [
+"🔐 클리어런스"
+],
+"remote": false,
+"first_seen": "2026-12-08",
+"last_seen": "2026-12-08",
+"group": "",
+"company_key": null
+},
+{
+"id": "wirelessmoduletestengineerrfateforaglobalconsumerelectronicscompanyinsunnyvaleca|osiengineeri|sfbayarea",
+"title": "Wireless Module Test Engineer (RF / ATE) for a Global Consumer Electronics Company in Sunnyvale, CA",
+"company": "OSI Engineering",
+"location": "Sunnyvale, CA",
+"metro": "SF Bay Area",
+"url": "https://www.linkedin.com/jobs/view/wireless-module-test-engineer-rf-ate-for-a-global-consumer-electronics-company-in-sunnyvale-ca-at-osi-engineering-4497766461",
+"posted": "2026-12-05",
+"sources": [
+"JSearch/LinkedIn"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-08",
+"last_seen": "2026-12-08",
+"group": "",
+"company_key": null
+},
+{
+"id": "rficvalidationengineerbringnextgenwirelesstolife|infotreeglob|sandiego",
+"title": "RFIC Validation Engineer | Bring Next-Gen Wireless to Life",
+"company": "Infotree Global Solutions Inc.",
+"location": "San Diego, CA",
+"metro": "San Diego",
+"url": "https://www.jobleads.com/us/job/rfic-validation-engineer-bring-next-gen-wireless-to-life--san-diego--eb372f0aee3147d945bfe5e81d085bd2f",
+"posted": "2026-12-05",
+"sources": [
+"JSearch/JobLeads"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-08",
+"last_seen": "2026-12-08",
+"group": "",
+"company_key": null
+},
+{
+"id": "radiofrequencyengineer|sr2|sfbayarea",
+"title": "Radio Frequency Engineer",
+"company": "SR2",
+"location": "San Jose, CA",
+"metro": "SF Bay Area",
+"url": "https://www.linkedin.com/jobs/view/radio-frequency-engineer-at-sr2-4496107116",
+"posted": "2026-12-04",
+"sources": [
+"JSearch/LinkedIn"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-08",
+"last_seen": "2026-12-08",
+"group": "",
+"company_key": null
+},
+{
+"id": "seniorrfelectricalengineeringleaderspaceradar|leolabs|sfbayarea",
+"title": "Senior RF & Electrical Engineering Leader, Space Radar",
+"company": "LeoLabs, Inc.",
+"location": "Menlo Park, CA",
+"metro": "SF Bay Area",
+"url": "https://www.jobleads.com/us/job/senior-rf-electrical-engineering-leader-space-radar--menlo-park--ebe3d7df807b2106274412e7bc73314e0",
+"posted": "2026-12-04",
+"sources": [
+"JSearch/JobLeads"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-08",
+"last_seen": "2026-12-08",
+"group": "",
+"company_key": null
+},
+{
+"id": "agloballyleadingconsumertechnologycompanybasedinsunnyvalecaisseekingawirelessmoduleengineertojointheirteam|osiengineeri|sfbayarea",
+"title": "A globally leading consumer technology company based in Sunnyvale, CA is seeking a Wireless Module Engineer to join their team!",
+"company": "OSI Engineering",
+"location": "Cupertino, CA",
+"metro": "SF Bay Area",
+"url": "https://www.linkedin.com/jobs/view/a-globally-leading-consumer-technology-company-based-in-sunnyvale-ca-is-seeking-a-wireless-module-engineer-to-join-their-team%21-at-osi-engineering-4497344900",
+"posted": "2026-12-04",
+"sources": [
+"JSearch/LinkedIn"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-08",
+"last_seen": "2026-12-08",
+"group": "",
+"company_key": null
+},
+{
+"id": "seniorspaceradarintegrationverificationengineer|leolabs|sfbayarea",
+"title": "Senior Space Radar Integration & Verification Engineer",
+"company": "LeoLabs, Inc.",
+"location": "Menlo Park, CA",
+"metro": "SF Bay Area",
+"url": "https://www.jobleads.com/us/job/senior-space-radar-integration-verification-engineer--menlo-park--e16b5b11fbbd212c76439b1722939ee73",
+"posted": "2026-12-04",
+"sources": [
+"JSearch/JobLeads"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-08",
+"last_seen": "2026-12-08",
+"group": "",
+"company_key": null
+},
+{
+"id": "cellularrficvalidationengineer|osiengineeri|sandiego",
+"title": "Cellular RFIC Validation Engineer",
+"company": "OSI Engineering",
+"location": "San Diego, CA",
+"metro": "San Diego",
+"url": "https://www.linkedin.com/jobs/view/cellular-rfic-validation-engineer-at-osi-engineering-4497598482",
+"posted": "2026-12-04",
+"sources": [
+"JSearch/LinkedIn"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-08",
+"last_seen": "2026-12-08",
+"group": "",
+"company_key": null
+},
+{
+"id": "hiringsenioroucsmerfengineerwashingtondcmetroarea|luzontechnol|washingtondc",
+"title": "Hiring: Senior OUC SME RF Engineer: Washington, DC Metro area.",
+"company": "Luzon Technologies",
+"location": "Washington, DC",
+"metro": "Washington DC",
+"url": "https://www.indeed.com/viewjob?jk=a72cf8a348f036ad",
+"posted": "2026-12-04",
+"sources": [
+"JSearch/Indeed"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-08",
+"last_seen": "2026-12-08",
+"group": "",
+"company_key": null
+},
+{
+"id": "radiofrequencyengineersenior|ahutechnolog|washingtondc",
+"title": "Radio Frequency Engineer Senior",
+"company": "AHU Technologies",
+"location": "Washington, DC",
+"metro": "Washington DC",
+"url": "https://www.monster.com/job-openings/radio-frequency-engineer-senior-washington-dc--d5889014-84d4-488c-87ff-a539c4a6d806",
+"posted": "2026-12-02",
+"sources": [
+"JSearch/Monster"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-08",
+"last_seen": "2026-12-08",
+"group": "",
+"company_key": null
+},
+{
+"id": "rfdesignengineerataxirosemiconductorpvtltdsandiegoca|axirosemicon|sandiego",
+"title": "RF Design Engineer at Axiro Semiconductor Pvt Ltd San Diego, CA",
+"company": "Axiro Semiconductor Pvt Ltd",
+"location": "San Diego, CA",
+"metro": "San Diego",
+"url": "https://registerfortabernacles.com/gig/job/rf-design-engineer-at-axiro-semiconductor-pvt-ltd-san-diego-ca-MjJxMUpGK3kvdFNCTjVDeVUyalVxSTYx",
+"posted": "2026-12-01",
+"sources": [
+"JSearch/Registerfortabernacles.com"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-08",
+"last_seen": "2026-12-08",
+"group": "",
+"company_key": null
+},
+{
+"id": "analogrficlayoutengineer|broadcom|sandiego",
+"title": "Analog & RF IC Layout Engineer",
+"company": "Broadcom",
+"location": "San Diego, CA",
+"metro": "San Diego",
+"url": "https://www.indeed.com/viewjob?jk=6eabc74a3295623a",
+"posted": "2026-12-01",
+"sources": [
+"JSearch/Indeed"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-08",
+"last_seen": "2026-12-08",
+"group": "RF·통신",
+"company_key": "Broadcom"
+},
+{
+"id": "hfrfradarhardwareengineertechstaff|mitlincolnla|boston",
+"title": "HF RF Radar Hardware Engineer (Tech Staff)",
+"company": "MIT Lincoln Laboratory",
+"location": "Lexington, MA",
+"metro": "Boston",
+"url": "https://careers.ll.mit.edu/job/Lexington-HF-RF-Radar-Hardware-Engineer-%28Tech-Staff%29-MA-02420/1456705900/",
 "posted": "",
 "sources": [
 "회사/successfactors"
@@ -405,7 +737,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-05",
-"last_seen": "2026-12-06",
+"last_seen": "2026-12-08",
 "group": "",
 "company_key": null
 },
@@ -446,6 +778,43 @@
 "last_seen": "2026-12-08",
 "group": "방산",
 "company_key": "Leidos"
+},
+{
+"id": "seniorrficlayoutengineerwirelesssiliconinnovator|apple|sandiego",
+"title": "Senior RFIC Layout Engineer - Wireless Silicon Innovator",
+"company": "Apple",
+"location": "San Diego, CA",
+"metro": "San Diego",
+"url": "https://www.jobleads.com/us/job/senior-rfic-layout-engineer-wireless-silicon-innovator--san-diego--e7c955a6d5b9f6b62f84ff73cd217201c",
+"posted": "2026-12-02",
+"sources": [
+"JSearch/JobLeads"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-05",
+"last_seen": "2026-12-08",
+"group": "RF·통신",
+"company_key": "Apple"
+},
+{
+"id": "seniorrfengineerlandmobileradiopublicsafetyonsitewashingtondc|tecknomic|washingtondc",
+"title": "Senior RF Engineer, Land Mobile Radio / Public Safety (Onsite, Washington, DC)",
+"company": "Tecknomic",
+"location": "Washington, DC",
+"metro": "Washington DC",
+"url": "https://www.linkedin.com/jobs/view/senior-rf-engineer-land-mobile-radio-public-safety-onsite-washington-dc-at-tecknomic-4497094055",
+"posted": "2026-12-01",
+"sources": [
+"JSearch/Jobright",
+"JSearch/LinkedIn"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-05",
+"last_seen": "2026-12-08",
+"group": "",
+"company_key": null
 },
 {
 "id": "seniorrfsystemsengineerantennaemiinnovation|draper|boston",
@@ -556,24 +925,6 @@
 "company_key": null
 },
 {
-"id": "seniorrficlayoutengineerwirelesssiliconinnovator|apple|sandiego",
-"title": "Senior RFIC Layout Engineer - Wireless Silicon Innovator",
-"company": "Apple",
-"location": "San Diego, CA",
-"metro": "San Diego",
-"url": "https://www.jobleads.com/us/job/senior-rfic-layout-engineer-wireless-silicon-innovator--san-diego--e7c955a6d5b9f6b62f84ff73cd217201c",
-"posted": "",
-"sources": [
-"JSearch/JobLeads"
-],
-"flags": [],
-"remote": false,
-"first_seen": "2026-12-05",
-"last_seen": "2026-12-05",
-"group": "RF·통신",
-"company_key": "Apple"
-},
-{
 "id": "satellitephasedarrayrfarchitectglobalconnectivity|amazon|sandiego",
 "title": "Satellite Phased Array RF Architect — Global Connectivity",
 "company": "Amazon",
@@ -590,24 +941,6 @@
 "last_seen": "2026-12-05",
 "group": "RF·통신",
 "company_key": "Amazon"
-},
-{
-"id": "seniorrfengineerlandmobileradiopublicsafetyonsitewashingtondc|tecknomic|washingtondc",
-"title": "Senior RF Engineer, Land Mobile Radio / Public Safety (Onsite, Washington, DC)",
-"company": "Tecknomic",
-"location": "Washington, DC",
-"metro": "Washington DC",
-"url": "https://www.linkedin.com/jobs/view/senior-rf-engineer-land-mobile-radio-public-safety-onsite-washington-dc-at-tecknomic-4497094055",
-"posted": "",
-"sources": [
-"JSearch/LinkedIn"
-],
-"flags": [],
-"remote": false,
-"first_seen": "2026-12-05",
-"last_seen": "2026-12-05",
-"group": "",
-"company_key": null
 },
 {
 "id": "navalewsystemstestengineerrffieldtrials|envisioneeri|washingtondc",
@@ -1116,7 +1449,7 @@
 "company": "Qualcomm",
 "location": "Santa Clara, California",
 "metro": "SF Bay Area",
-"url": "https://qualcomm.eightfold.ai/careers/job/446722316780",
+"url": "https://careers.qualcomm.com/careers/job/446722316780",
 "posted": "2026-12-01",
 "sources": [
 "회사/eightfold"
@@ -2164,7 +2497,7 @@
 "company": "Qualcomm",
 "location": "San Diego, California",
 "metro": "San Diego",
-"url": "https://qualcomm.eightfold.ai/careers/job/446721825099",
+"url": "https://careers.qualcomm.com/careers/job/446721825099",
 "posted": "2026-11-24",
 "sources": [
 "회사/eightfold"
@@ -3782,7 +4115,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-11-19",
-"last_seen": "2026-11-28",
+"last_seen": "2026-12-08",
 "group": "RF·통신",
 "company_key": "Apple"
 },
@@ -4120,7 +4453,7 @@
 "company": "Qualcomm",
 "location": "San Jose, California / Santa Clara, California",
 "metro": "SF Bay Area",
-"url": "https://qualcomm.eightfold.ai/careers/job/446722170124",
+"url": "https://careers.qualcomm.com/careers/job/446722170124",
 "posted": "2026-11-17",
 "sources": [
 "회사/eightfold"
@@ -4288,7 +4621,7 @@
 "company": "Apple",
 "location": "San Francisco Bay Area",
 "metro": "SF Bay Area",
-"url": "https://jobs.apple.com/en-us/details/200695227/connectivity-rf-hardware-design-engineer",
+"url": "https://jobs.apple.com/en-us/details/200695216/connectivity-rf-hardware-design-engineer",
 "posted": "2026-11-16",
 "sources": [
 "회사/apple"
@@ -6184,7 +6517,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-11-11",
-"last_seen": "2026-11-16",
+"last_seen": "2026-12-08",
 "group": "",
 "company_key": null
 },
@@ -6798,7 +7131,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-11-10",
-"last_seen": "2026-11-10",
+"last_seen": "2026-12-08",
 "group": "",
 "company_key": null
 },
@@ -7602,7 +7935,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-11-07",
-"last_seen": "2026-11-07",
+"last_seen": "2026-12-08",
 "group": "",
 "company_key": null
 },
@@ -8243,7 +8576,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-11-04",
-"last_seen": "2026-11-07",
+"last_seen": "2026-12-08",
 "group": "",
 "company_key": null
 },
@@ -9496,7 +9829,7 @@
 ],
 "remote": false,
 "first_seen": "2026-10-30",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-08",
 "group": "방산",
 "company_key": "Leidos"
 },
@@ -9637,7 +9970,7 @@
 "company": "Qualcomm",
 "location": "San Diego, California",
 "metro": "San Diego",
-"url": "https://qualcomm.eightfold.ai/careers/job/446721861049",
+"url": "https://careers.qualcomm.com/careers/job/446721861049",
 "posted": "2026-10-29",
 "sources": [
 "회사/eightfold"
@@ -10254,7 +10587,7 @@
 "company": "Qualcomm",
 "location": "San Diego, California",
 "metro": "San Diego",
-"url": "https://qualcomm.eightfold.ai/careers/job/446721126329",
+"url": "https://careers.qualcomm.com/careers/job/446721126329",
 "posted": "2026-10-26",
 "sources": [
 "회사/eightfold"
@@ -11876,7 +12209,7 @@
 "company": "Qualcomm",
 "location": "San Diego, California",
 "metro": "San Diego",
-"url": "https://qualcomm.eightfold.ai/careers/job/446721646685",
+"url": "https://careers.qualcomm.com/careers/job/446721646685",
 "posted": "2026-10-20",
 "sources": [
 "회사/eightfold"
@@ -11894,7 +12227,7 @@
 "company": "Qualcomm",
 "location": "San Diego, California",
 "metro": "San Diego",
-"url": "https://qualcomm.eightfold.ai/careers/job/446721646579",
+"url": "https://careers.qualcomm.com/careers/job/446721646579",
 "posted": "2026-10-20",
 "sources": [
 "회사/eightfold"
@@ -12684,7 +13017,7 @@
 ],
 "remote": false,
 "first_seen": "2026-10-17",
-"last_seen": "2026-12-02",
+"last_seen": "2026-12-08",
 "group": "방산",
 "company_key": "SAIC"
 },
@@ -13178,7 +13511,7 @@
 "company": "Qualcomm",
 "location": "San Diego, California",
 "metro": "San Diego",
-"url": "https://qualcomm.eightfold.ai/careers/job/446721579849",
+"url": "https://careers.qualcomm.com/careers/job/446721579849",
 "posted": "2026-10-14",
 "sources": [
 "회사/eightfold"
@@ -13878,7 +14211,7 @@
 "company": "Qualcomm",
 "location": "San Diego, California",
 "metro": "San Diego",
-"url": "https://qualcomm.eightfold.ai/careers/job/446720178865",
+"url": "https://careers.qualcomm.com/careers/job/446720178865",
 "posted": "2026-10-12",
 "sources": [
 "Adzuna",
@@ -14052,7 +14385,7 @@
 "company": "Qualcomm",
 "location": "San Diego, California",
 "metro": "San Diego",
-"url": "https://qualcomm.eightfold.ai/careers/job/446721493586",
+"url": "https://careers.qualcomm.com/careers/job/446721493586",
 "posted": "2026-10-12",
 "sources": [
 "회사/eightfold"
@@ -15736,12 +16069,13 @@
 "id": "associatedirectorelectronicwarfareresearchscientist|rtxraytheon|boston",
 "title": "Associate Director, Electronic Warfare Research Scientist",
 "company": "RTX / Raytheon",
-"location": "Cambridge, MA / Arlington, VA / Columbia, MD",
+"location": "cambridge, Massachusetts / columbia, Maryland / arlington, Virginia",
 "metro": "Boston",
-"url": "https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-MA-CAMBRIDGE-BBN01--10--50-Moulton-St--MOULTON-B2/Associate-Director--Electronic-Warfare-Research-Scientist_01880754",
+"url": "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-MA-CAMBRIDGE-BBN01--10--50-Moulton-St--MOULTON-B2/Associate-Director--Electronic-Warfare-Research-Scientist_01880754/apply",
 "posted": "2026-10-07",
 "sources": [
 "Adzuna",
+"회사/phenom",
 "회사/workday"
 ],
 "flags": [
@@ -15749,7 +16083,7 @@
 ],
 "remote": false,
 "first_seen": "2026-10-07",
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-08",
 "group": "방산",
 "company_key": "RTX / Raytheon"
 },
@@ -16258,7 +16592,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-10-06",
-"last_seen": "2026-12-02",
+"last_seen": "2026-12-08",
 "group": "",
 "company_key": null
 },
@@ -16446,7 +16780,7 @@
 "company": "Qualcomm",
 "location": "San Diego, California",
 "metro": "San Diego",
-"url": "https://qualcomm.eightfold.ai/careers/job/446722445743",
+"url": "https://careers.qualcomm.com/careers/job/446721408499",
 "posted": "2026-10-05",
 "sources": [
 "회사/eightfold"
@@ -16863,7 +17197,7 @@
 "company": "Qualcomm",
 "location": "San Diego, California",
 "metro": "San Diego",
-"url": "https://qualcomm.eightfold.ai/careers/job/446721161408",
+"url": "https://careers.qualcomm.com/careers/job/446721161408",
 "posted": "2026-10-01",
 "sources": [
 "회사/eightfold"
@@ -18419,7 +18753,7 @@
 "company": "Qualcomm",
 "location": "San Diego, California",
 "metro": "San Diego",
-"url": "https://qualcomm.eightfold.ai/careers/job/446721204321",
+"url": "https://careers.qualcomm.com/careers/job/446721204321",
 "posted": "2026-09-22",
 "sources": [
 "JSearch/Teal",
@@ -19070,7 +19404,7 @@
 "company": "Qualcomm",
 "location": "San Diego, California / Tempe, Arizona / Irvine, California / Santa Clara, California",
 "metro": "San Diego",
-"url": "https://qualcomm.eightfold.ai/careers/job/446720740912",
+"url": "https://careers.qualcomm.com/careers/job/446720740912",
 "posted": "2026-09-18",
 "sources": [
 "회사/eightfold"
@@ -19088,7 +19422,7 @@
 "company": "Qualcomm",
 "location": "San Diego, California",
 "metro": "San Diego",
-"url": "https://qualcomm.eightfold.ai/careers/job/446721161553",
+"url": "https://careers.qualcomm.com/careers/job/446721161553",
 "posted": "2026-09-18",
 "sources": [
 "회사/eightfold"
@@ -19106,7 +19440,7 @@
 "company": "Qualcomm",
 "location": "San Diego, California",
 "metro": "San Diego",
-"url": "https://qualcomm.eightfold.ai/careers/job/446721161405",
+"url": "https://careers.qualcomm.com/careers/job/446721161405",
 "posted": "2026-09-18",
 "sources": [
 "회사/eightfold"
@@ -19124,7 +19458,7 @@
 "company": "Qualcomm",
 "location": "San Diego, California",
 "metro": "San Diego",
-"url": "https://qualcomm.eightfold.ai/careers/job/446721159541",
+"url": "https://careers.qualcomm.com/careers/job/446721159541",
 "posted": "2026-09-18",
 "sources": [
 "회사/eightfold"
@@ -19142,7 +19476,7 @@
 "company": "Qualcomm",
 "location": "San Diego, California / Boxborough, Massachusetts / New Jersey / Santa Clara, California",
 "metro": "San Diego",
-"url": "https://qualcomm.eightfold.ai/careers/job/446720740637",
+"url": "https://careers.qualcomm.com/careers/job/446720740637",
 "posted": "2026-09-18",
 "sources": [
 "회사/eightfold"
@@ -19219,7 +19553,7 @@
 "company": "Qualcomm",
 "location": "San Diego, California",
 "metro": "San Diego",
-"url": "https://qualcomm.eightfold.ai/careers/job/446718350883",
+"url": "https://careers.qualcomm.com/careers/job/446718350883",
 "posted": "2026-09-17",
 "sources": [
 "회사/eightfold"
@@ -19237,7 +19571,7 @@
 "company": "Qualcomm",
 "location": "San Diego, California",
 "metro": "San Diego",
-"url": "https://qualcomm.eightfold.ai/careers/job/446721085221",
+"url": "https://careers.qualcomm.com/careers/job/446721085221",
 "posted": "2026-09-17",
 "sources": [
 "회사/eightfold"
@@ -19255,7 +19589,7 @@
 "company": "Qualcomm",
 "location": "San Diego, California",
 "metro": "San Diego",
-"url": "https://qualcomm.eightfold.ai/careers/job/446720710075",
+"url": "https://careers.qualcomm.com/careers/job/446720710075",
 "posted": "2026-09-17",
 "sources": [
 "회사/eightfold"
@@ -19273,7 +19607,7 @@
 "company": "Qualcomm",
 "location": "San Diego, California",
 "metro": "San Diego",
-"url": "https://qualcomm.eightfold.ai/careers/job/446720710088",
+"url": "https://careers.qualcomm.com/careers/job/446720710088",
 "posted": "2026-09-17",
 "sources": [
 "회사/eightfold"
@@ -19291,7 +19625,7 @@
 "company": "Qualcomm",
 "location": "San Diego, California",
 "metro": "San Diego",
-"url": "https://qualcomm.eightfold.ai/careers/job/446720962359",
+"url": "https://careers.qualcomm.com/careers/job/446720962359",
 "posted": "2026-09-17",
 "sources": [
 "회사/eightfold"
@@ -19698,7 +20032,7 @@
 "company": "Qualcomm",
 "location": "Santa Clara, California",
 "metro": "SF Bay Area",
-"url": "https://qualcomm.eightfold.ai/careers/job/446721085767",
+"url": "https://careers.qualcomm.com/careers/job/446721085767",
 "posted": "2026-09-17",
 "sources": [
 "JSearch/LinkedIn",
@@ -19896,12 +20230,13 @@
 "id": "seniorprincipalantennamicrowaveengineer|rtxraytheon|boston",
 "title": "Sr Principal Antenna Microwave Engineer",
 "company": "RTX / Raytheon",
-"location": "Tewksbury, MA",
+"location": "tewksbury, Massachusetts",
 "metro": "Boston",
-"url": "https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-MA-TEWKSBURY-TB1--50-Apple-Hill-Dr--ASSABET-BLDG/Sr-Principal-Antenna-Microwave-Engineer_01862647",
+"url": "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-MA-TEWKSBURY-TB1--50-Apple-Hill-Dr--ASSABET-BLDG/Sr-Principal-Antenna-Microwave-Engineer_01862647/apply",
 "posted": "2026-09-16",
 "sources": [
 "Adzuna",
+"회사/phenom",
 "회사/workday"
 ],
 "flags": [
@@ -19910,7 +20245,7 @@
 ],
 "remote": false,
 "first_seen": "2026-09-17",
-"last_seen": "2026-11-27",
+"last_seen": "2026-12-08",
 "company_key": "RTX / Raytheon",
 "group": "방산"
 },
@@ -20528,12 +20863,13 @@
 "id": "antennaandmicrowaveengineerii|rtxraytheon|boston",
 "title": "Antenna and Microwave Engineer II - Onsite with Security Clearance",
 "company": "RTX / Raytheon",
-"location": "Tewksbury, MA",
+"location": "tewksbury, Massachusetts",
 "metro": "Boston",
-"url": "https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-MA-TEWKSBURY-TB1--50-Apple-Hill-Dr--ASSABET-BLDG/Antenna-and-Microwave-Engineer-II_01861482",
+"url": "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-MA-TEWKSBURY-TB1--50-Apple-Hill-Dr--ASSABET-BLDG/Antenna-and-Microwave-Engineer-II---Onsite_01873345/apply",
 "posted": "2026-09-09",
 "sources": [
 "Adzuna",
+"회사/phenom",
 "회사/workday"
 ],
 "flags": [
@@ -20542,7 +20878,7 @@
 ],
 "remote": false,
 "first_seen": "2026-09-17",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-08",
 "company_key": "RTX / Raytheon",
 "group": "방산"
 },
@@ -22183,12 +22519,13 @@
 "id": "principalelectricalengineerradarcomputingandnetworksystemdesign|rtxraytheon|boston",
 "title": "Principal Electrical Engineer - Radar Computing and Network System Design",
 "company": "RTX / Raytheon",
-"location": "Tewksbury, MA / Marlborough, MA",
+"location": "tewksbury, Massachusetts / marlborough, Massachusetts",
 "metro": "Boston",
-"url": "https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-MA-TEWKSBURY-TB1--50-Apple-Hill-Dr--ASSABET-BLDG/Principal-Electrical-Engineer---Radar-Computing-and-Network-System-Design_01863627-1",
+"url": "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-MA-TEWKSBURY-TB1--50-Apple-Hill-Dr--ASSABET-BLDG/Principal-Electrical-Engineer---Radar-Computing-and-Network-System-Design_01863627-1/apply",
 "posted": "2026-08-18",
 "sources": [
 "Adzuna",
+"회사/phenom",
 "회사/workday"
 ],
 "flags": [

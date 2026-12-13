@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-12T04:17:10+00:00",
+"updated": "2026-12-13T02:49:55+00:00",
 "companies": [
 {
 "name": "Lockheed Martin",
@@ -8,13 +8,13 @@
 "via": "eightfold",
 "source": "{\"host\": \"lockheedmartin.eightfold.ai\", \"domain\": \"lockheedmartin.com\"}",
 "count": 117,
-"seconds": 539,
+"seconds": 445,
 "in_metro": 20,
 "other_locations": [
 "Fort Worth, TX",
 "Grand Prairie, TX",
 "Littleton, CO",
-"Marietta, GA"
+"Marietta, GA / Palmdale, CA"
 ],
 "listed": 29,
 "link": "https://lockheedmartin.eightfold.ai/careers"
@@ -40,7 +40,7 @@
 "via": "eightfold",
 "source": "{\"host\": \"jobs.northropgrumman.com\", \"domain\": \"ngc.com\"}",
 "count": 76,
-"seconds": 261,
+"seconds": 262,
 "in_metro": 42,
 "other_locations": [
 "Plymouth, Minnesota",
@@ -89,14 +89,14 @@
 "via": "phenom",
 "source": "https://jobs.baesystems.com/global/en",
 "count": 15,
-"seconds": 358,
+"seconds": 359,
 "in_metro": 8,
 "other_locations": [
-"Westminster, Colorado",
 "Wayne, New Jersey",
-"Austin, Texas"
+"Austin, Texas",
+"Westminster, Colorado"
 ],
-"listed": 50,
+"listed": 51,
 "link": "https://jobs.baesystems.com/global/en"
 },
 {
@@ -106,7 +106,7 @@
 "via": "radancy",
 "source": "https://careers.l3harris.com",
 "count": 23,
-"seconds": 22,
+"seconds": 21,
 "in_metro": 1,
 "other_locations": [
 "Salt Lake City, UT",
@@ -138,7 +138,7 @@
 "via": "successfactors",
 "source": "https://jobs.hii-tsd.com",
 "count": 18,
-"seconds": 24,
+"seconds": 21,
 "in_metro": 6,
 "other_locations": [
 "Syracuse, NY, New York",
@@ -187,7 +187,7 @@
 "source": "",
 "count": 0,
 "error": "workday: Workday HTTP 429",
-"seconds": 60,
+"seconds": 3,
 "in_metro": 0,
 "other_locations": [],
 "listed": 0,
@@ -201,7 +201,7 @@
 "source": "",
 "count": 0,
 "error": "채용 시스템을 찾지 못함",
-"seconds": 1,
+"seconds": 0,
 "in_metro": 0,
 "other_locations": [],
 "listed": 0,
@@ -247,8 +247,8 @@
 "other_locations": [
 "Florham Park, NJ",
 "Portsmouth, VA",
-"Aurora, CO",
-"Melbourne, FL"
+"Melbourne, FL",
+"International - Australia"
 ],
 "listed": 16,
 "link": "https://caci.eightfold.ai/careers"
@@ -261,7 +261,7 @@
 "source": "",
 "count": 0,
 "error": "workday: Workday HTTP 429",
-"seconds": 3,
+"seconds": 0,
 "in_metro": 0,
 "other_locations": [],
 "listed": 21,
@@ -275,7 +275,7 @@
 "source": "",
 "count": 0,
 "error": "workday: Workday HTTP 429; phenom: Phenom HTTP 404",
-"seconds": 9,
+"seconds": 3,
 "in_metro": 0,
 "other_locations": [],
 "listed": 0,
@@ -324,7 +324,7 @@
 "seconds": 6,
 "in_metro": 0,
 "other_locations": [],
-"listed": 11,
+"listed": 12,
 "link": "https://www.amentum.com/careers/"
 },
 {
@@ -353,7 +353,7 @@
 "seconds": 6,
 "in_metro": 0,
 "other_locations": [],
-"listed": 9,
+"listed": 8,
 "link": "https://careers.kbr.com/us/en"
 },
 {
@@ -364,7 +364,7 @@
 "source": "",
 "count": 0,
 "error": "채용 시스템을 찾지 못함",
-"seconds": 3,
+"seconds": 0,
 "in_metro": 0,
 "other_locations": [],
 "listed": 0,
@@ -435,7 +435,7 @@
 "via": "jibe",
 "source": "https://jobs.echostar.com",
 "count": 0,
-"seconds": 25,
+"seconds": 22,
 "in_metro": 0,
 "other_locations": [],
 "listed": 0,
@@ -448,7 +448,7 @@
 "via": "successfactors",
 "source": "https://careers.sessd.com",
 "count": 1,
-"seconds": 18,
+"seconds": 15,
 "in_metro": 1,
 "other_locations": [],
 "listed": 1,
@@ -524,7 +524,7 @@
 "source": "",
 "count": 0,
 "error": "workday: Workday HTTP 429",
-"seconds": 56,
+"seconds": 50,
 "in_metro": 0,
 "other_locations": [],
 "listed": 6,
@@ -537,7 +537,7 @@
 "via": "lever",
 "source": "palantir",
 "count": 0,
-"seconds": 2,
+"seconds": 1,
 "in_metro": 0,
 "other_locations": [],
 "listed": 0,
@@ -576,7 +576,7 @@
 "via": "ashby",
 "source": "applied",
 "count": 0,
-"seconds": 1,
+"seconds": 0,
 "in_metro": 0,
 "other_locations": [],
 "listed": 0,
@@ -660,7 +660,7 @@
 "via": "jobsyn",
 "source": "sandia.jobs",
 "count": 4,
-"seconds": 17,
+"seconds": 18,
 "in_metro": 0,
 "other_locations": [
 "Albuquerque, NM"
@@ -676,7 +676,7 @@
 "source": "",
 "count": 0,
 "error": "workday: Workday HTTP 429",
-"seconds": 9,
+"seconds": 6,
 "in_metro": 0,
 "other_locations": [],
 "listed": 8,
@@ -689,12 +689,12 @@
 "via": "phenom",
 "source": "https://careers.mitre.org/us/en",
 "count": 10,
-"seconds": 361,
+"seconds": 358,
 "in_metro": 7,
 "other_locations": [
 "Huntsville, Alabama",
-"Colorado Springs, Colorado",
-"Boulder, Colorado"
+"Boulder, Colorado",
+"Colorado Springs, Colorado"
 ],
 "listed": 13,
 "link": "https://careers.mitre.org/us/en"
@@ -707,7 +707,7 @@
 "source": "",
 "count": 0,
 "error": "icims: iCIMS 결과 0건 (형식 확인 필요); icims: iCIMS HTTP 404; icims: iCIMS 결과 0건 (형식 확인 필요); radancy: Radancy HTTP 404",
-"seconds": 46,
+"seconds": 43,
 "in_metro": 0,
 "other_locations": [],
 "listed": 4,
@@ -750,7 +750,7 @@
 "source": "",
 "count": 0,
 "error": "채용 시스템을 찾지 못함",
-"seconds": 1,
+"seconds": 0,
 "in_metro": 0,
 "other_locations": [],
 "listed": 0,
@@ -806,8 +806,8 @@
 "status": "ok",
 "via": "apple",
 "source": "true",
-"count": 77,
-"seconds": 78,
+"count": 76,
+"seconds": 79,
 "in_metro": 5,
 "other_locations": [
 "Waltham",
@@ -815,7 +815,7 @@
 "San Diego",
 "Sunnyvale"
 ],
-"listed": 81,
+"listed": 82,
 "link": "https://jobs.apple.com/en-us/search?search=RF"
 },
 {
@@ -823,18 +823,18 @@
 "group": "RF·통신",
 "status": "ok",
 "via": "eightfold",
-"source": "{\"host\": \"qualcomm.eightfold.ai\", \"domain\": \"qualcomm.com\"}",
+"source": "{\"host\": \"careers.qualcomm.com\", \"domain\": \"qualcomm.com\"}",
 "count": 46,
-"seconds": 500,
+"seconds": 325,
 "in_metro": 25,
 "other_locations": [
 "Boulder, Colorado",
 "Hyderabad, Telangāna, India",
-"Haifa, Haifa District, Israel",
-"Farnborough, United Kingdom"
+"Hsinchu City, Taiwan",
+"Bangalore, India"
 ],
-"listed": 41,
-"link": "https://qualcomm.eightfold.ai/careers"
+"listed": 40,
+"link": "https://careers.qualcomm.com/careers"
 },
 {
 "name": "SpaceX",
@@ -851,7 +851,7 @@
 "Bastrop, TX",
 "Hawthorne, CA"
 ],
-"listed": 19,
+"listed": 18,
 "link": "https://job-boards.greenhouse.io/spacex"
 },
 {

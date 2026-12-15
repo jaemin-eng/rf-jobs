@@ -1,37 +1,31 @@
 {
-"updated": "2026-12-14T02:36:59+00:00",
+"updated": "2026-12-15T08:34:54+00:00",
 "companies": [
 {
 "name": "Lockheed Martin",
 "group": "방산",
-"status": "ok",
-"via": "eightfold",
-"source": "{\"host\": \"lockheedmartin.eightfold.ai\", \"domain\": \"lockheedmartin.com\"}",
-"count": 117,
-"seconds": 424,
-"in_metro": 20,
-"other_locations": [
-"Fort Worth, TX",
-"Grand Prairie, TX",
-"Littleton, CO",
-"Marietta, GA / Palmdale, CA"
-],
+"status": "fail",
+"via": "",
+"source": "",
+"count": 0,
+"error": "eightfold: Eightfold pcsx HTTP 429, v2 HTTP 403",
+"seconds": 258,
+"in_metro": 0,
+"other_locations": [],
 "listed": 29,
 "link": "https://lockheedmartin.eightfold.ai/careers"
 },
 {
 "name": "RTX / Raytheon",
 "group": "방산",
-"status": "ok",
-"via": "phenom",
-"source": "https://careers.rtx.com/global/en",
-"count": 9,
-"seconds": 361,
-"in_metro": 6,
-"other_locations": [
-"el segundo, California",
-"plano, Texas"
-],
+"status": "fail",
+"via": "",
+"source": "",
+"count": 0,
+"error": "workday: Workday HTTP 429; phenom: Phenom HTTP 403",
+"seconds": 3,
+"in_metro": 0,
+"other_locations": [],
 "listed": 81,
 "link": "https://careers.rtx.com/global/en"
 },
@@ -41,16 +35,16 @@
 "status": "ok",
 "via": "eightfold",
 "source": "{\"host\": \"jobs.northropgrumman.com\", \"domain\": \"ngc.com\"}",
-"count": 76,
-"seconds": 262,
-"in_metro": 42,
+"count": 75,
+"seconds": 255,
+"in_metro": 41,
 "other_locations": [
-"Plymouth, Minnesota",
 "Clearfield, Utah",
+"Plymouth, Minnesota",
 "Rolling Meadows, Illinois",
 "Goleta, California"
 ],
-"listed": 84,
+"listed": 85,
 "link": "https://jobs.northropgrumman.com/careers"
 },
 {
@@ -63,8 +57,8 @@
 "seconds": 42,
 "in_metro": 1,
 "other_locations": [
-"Scottsdale, AZ",
 "Colorado Springs, CO",
+"Scottsdale, AZ",
 "Mcleansville, NC"
 ],
 "listed": 1,
@@ -94,9 +88,9 @@
 "seconds": 358,
 "in_metro": 8,
 "other_locations": [
-"Westminster, Colorado",
 "Wayne, New Jersey",
-"Austin, Texas"
+"Austin, Texas",
+"Westminster, Colorado"
 ],
 "listed": 51,
 "link": "https://jobs.baesystems.com/global/en"
@@ -127,7 +121,7 @@
 "source": "",
 "count": 0,
 "error": "workday: Workday HTTP 429",
-"seconds": 2,
+"seconds": 0,
 "in_metro": 0,
 "other_locations": [],
 "listed": 0,
@@ -139,7 +133,7 @@
 "status": "ok",
 "via": "successfactors",
 "source": "https://jobs.hii-tsd.com",
-"count": 18,
+"count": 20,
 "seconds": 22,
 "in_metro": 6,
 "other_locations": [
@@ -159,7 +153,7 @@
 "source": "",
 "count": 0,
 "error": "채용 시스템을 찾지 못함",
-"seconds": 15,
+"seconds": 9,
 "in_metro": 0,
 "other_locations": [],
 "listed": 0,
@@ -189,7 +183,7 @@
 "source": "",
 "count": 0,
 "error": "workday: Workday HTTP 429",
-"seconds": 6,
+"seconds": 5,
 "in_metro": 0,
 "other_locations": [],
 "listed": 0,
@@ -217,7 +211,7 @@
 "source": "",
 "count": 0,
 "error": "workday: Workday HTTP 429",
-"seconds": 5,
+"seconds": 3,
 "in_metro": 0,
 "other_locations": [],
 "listed": 15,
@@ -231,10 +225,10 @@
 "source": "",
 "count": 0,
 "error": "ttcportals: TTC HTTP 403",
-"seconds": 3,
+"seconds": 6,
 "in_metro": 0,
 "other_locations": [],
-"listed": 18,
+"listed": 17,
 "link": "https://jobs.saic.com/search/jobs"
 },
 {
@@ -243,14 +237,14 @@
 "status": "ok",
 "via": "eightfold",
 "source": "{\"host\": \"caci.eightfold.ai\", \"domain\": \"caci.com\"}",
-"count": 28,
+"count": 27,
 "seconds": 75,
 "in_metro": 18,
 "other_locations": [
 "Florham Park, NJ",
 "Portsmouth, VA",
-"Windsor Mill, MD",
-"Albuquerque, NM"
+"Albuquerque, NM",
+"International - Australia"
 ],
 "listed": 16,
 "link": "https://caci.eightfold.ai/careers"
@@ -263,7 +257,7 @@
 "source": "",
 "count": 0,
 "error": "workday: Workday HTTP 429",
-"seconds": 2,
+"seconds": 0,
 "in_metro": 0,
 "other_locations": [],
 "listed": 21,
@@ -277,7 +271,7 @@
 "source": "",
 "count": 0,
 "error": "workday: Workday HTTP 429; phenom: Phenom HTTP 404",
-"seconds": 9,
+"seconds": 6,
 "in_metro": 0,
 "other_locations": [],
 "listed": 0,
@@ -289,16 +283,16 @@
 "status": "ok",
 "via": "icims",
 "source": "https://careers-peraton.icims.com",
-"count": 14,
+"count": 13,
 "seconds": 27,
-"in_metro": 7,
+"in_metro": 8,
 "other_locations": [
 "Kirtland Afb, NM",
-"Palestine, TX",
 "Red Bank, NJ",
-"(위치 없음)"
+"(위치 없음)",
+"Fort Irwin, CA"
 ],
-"listed": 18,
+"listed": 15,
 "link": "https://careers-peraton.icims.com"
 },
 {
@@ -309,7 +303,7 @@
 "source": "",
 "count": 0,
 "error": "workday: Workday HTTP 429",
-"seconds": 57,
+"seconds": 24,
 "in_metro": 0,
 "other_locations": [],
 "listed": 0,
@@ -323,10 +317,10 @@
 "source": "",
 "count": 0,
 "error": "workday: Workday HTTP 429; workday: Workday HTTP 429",
-"seconds": 9,
+"seconds": 6,
 "in_metro": 0,
 "other_locations": [],
-"listed": 12,
+"listed": 11,
 "link": "https://www.amentum.com/careers/"
 },
 {
@@ -335,10 +329,11 @@
 "status": "ok",
 "via": "jibe",
 "source": "https://careers.gov2x.com",
-"count": 3,
-"seconds": 24,
+"count": 4,
+"seconds": 22,
 "in_metro": 2,
 "other_locations": [
+"Naples",
 "Wahiawa, Hawaii"
 ],
 "listed": 2,
@@ -418,7 +413,7 @@
 "status": "ok",
 "via": "jibe",
 "source": "https://careers.viasat.com",
-"count": 15,
+"count": 14,
 "seconds": 9,
 "in_metro": 5,
 "other_locations": [
@@ -437,7 +432,7 @@
 "via": "jibe",
 "source": "https://jobs.echostar.com",
 "count": 0,
-"seconds": 28,
+"seconds": 24,
 "in_metro": 0,
 "other_locations": [],
 "listed": 0,
@@ -539,7 +534,7 @@
 "via": "lever",
 "source": "palantir",
 "count": 0,
-"seconds": 1,
+"seconds": 0,
 "in_metro": 0,
 "other_locations": [],
 "listed": 0,
@@ -578,7 +573,7 @@
 "via": "ashby",
 "source": "applied",
 "count": 0,
-"seconds": 1,
+"seconds": 0,
 "in_metro": 0,
 "other_locations": [],
 "listed": 0,
@@ -592,7 +587,7 @@
 "source": "",
 "count": 0,
 "error": "greenhouse: Greenhouse HTTP 404; ashby: Ashby HTTP 404; lever: Lever HTTP 404",
-"seconds": 3,
+"seconds": 2,
 "in_metro": 0,
 "other_locations": [],
 "listed": 0,
@@ -636,7 +631,7 @@
 "via": "successfactors",
 "source": "https://careers.ll.mit.edu",
 "count": 12,
-"seconds": 42,
+"seconds": 44,
 "in_metro": 12,
 "other_locations": [],
 "listed": 23,
@@ -662,7 +657,7 @@
 "via": "jobsyn",
 "source": "sandia.jobs",
 "count": 4,
-"seconds": 20,
+"seconds": 18,
 "in_metro": 0,
 "other_locations": [
 "Albuquerque, NM"
@@ -678,7 +673,7 @@
 "source": "",
 "count": 0,
 "error": "workday: Workday HTTP 429",
-"seconds": 9,
+"seconds": 5,
 "in_metro": 0,
 "other_locations": [],
 "listed": 8,
@@ -690,15 +685,14 @@
 "status": "ok",
 "via": "phenom",
 "source": "https://careers.mitre.org/us/en",
-"count": 10,
-"seconds": 358,
-"in_metro": 7,
+"count": 13,
+"seconds": 361,
+"in_metro": 11,
 "other_locations": [
 "Huntsville, Alabama",
-"Boulder, Colorado",
-"Colorado Springs, Colorado"
+"Boulder, Colorado"
 ],
-"listed": 10,
+"listed": 15,
 "link": "https://careers.mitre.org/us/en"
 },
 {
@@ -709,7 +703,7 @@
 "source": "",
 "count": 0,
 "error": "icims: iCIMS 결과 0건 (형식 확인 필요); icims: iCIMS HTTP 404; icims: iCIMS 결과 0건 (형식 확인 필요); radancy: Radancy HTTP 404",
-"seconds": 46,
+"seconds": 45,
 "in_metro": 0,
 "other_locations": [],
 "listed": 4,
@@ -726,7 +720,7 @@
 "seconds": 3,
 "in_metro": 0,
 "other_locations": [],
-"listed": 14,
+"listed": 13,
 "link": "https://aerospace.org/careers"
 },
 {
@@ -809,7 +803,7 @@
 "via": "apple",
 "source": "true",
 "count": 77,
-"seconds": 80,
+"seconds": 78,
 "in_metro": 5,
 "other_locations": [
 "Waltham",
@@ -825,18 +819,18 @@
 "group": "RF·통신",
 "status": "ok",
 "via": "eightfold",
-"source": "{\"host\": \"careers.qualcomm.com\", \"domain\": \"qualcomm.com\"}",
+"source": "{\"host\": \"qualcomm.eightfold.ai\", \"domain\": \"qualcomm.com\"}",
 "count": 46,
-"seconds": 201,
+"seconds": 382,
 "in_metro": 25,
 "other_locations": [
 "Boulder, Colorado",
 "Hyderabad, Telangāna, India",
 "Bangalore, India",
-"Hsinchu City, Taiwan"
+"Farnborough, United Kingdom"
 ],
 "listed": 40,
-"link": "https://careers.qualcomm.com/careers"
+"link": "https://qualcomm.eightfold.ai/careers"
 },
 {
 "name": "SpaceX",
@@ -844,12 +838,12 @@
 "status": "ok",
 "via": "greenhouse",
 "source": "spacex",
-"count": 88,
+"count": 89,
 "seconds": 0,
 "in_metro": 15,
 "other_locations": [
-"Irvine, CA",
 "Redmond, WA",
+"Irvine, CA",
 "Bastrop, TX",
 "Hawthorne, CA"
 ],
@@ -862,7 +856,7 @@
 "status": "ok",
 "via": "greenhouse",
 "source": "astranis",
-"count": 10,
+"count": 9,
 "seconds": 0,
 "in_metro": 1,
 "other_locations": [

@@ -3979,7 +3979,13 @@
   "Adzuna:6005252232": "2026-12-16",
   "fastlabsseniorprincipalrfsystemsresearchengineer|baesystems|boston": "2026-12-16",
   "회사:Northrop Grumman:1340075923612": "2026-12-16",
-  "spaceradardataprocessingprincipalseniorprincipalengineersystems|northropgrum|washingtondc": "2026-12-16"
+  "spaceradardataprocessingprincipalseniorprincipalengineersystems|northropgrum|washingtondc": "2026-12-16",
+  "rfsystemsintegrationengineer|figure|sfbayarea": "2026-12-16",
+  "Adzuna:6005870011": "2026-12-16",
+  "rfsystemsengineermerrimacknh|michaelpage|boston": "2026-12-16",
+  "Adzuna:6006476527": "2026-12-16",
+  "engineerprincipalengineerrfmicrowavedesignskillbridgeconversion|northropgrum|washingtondc": "2026-12-16",
+  "회사:Northrop Grumman:1340071547271": "2026-12-16"
  },
  "jobs": {
   "signalintegrityengineer|hewlettpacka|sfbayarea": {
@@ -5060,7 +5066,7 @@
    ],
    "remote": false,
    "first_seen": "2026-09-17",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-16",
    "group": "방산",
    "company_key": "RTX / Raytheon"
   },
@@ -6489,7 +6495,7 @@
    "company": "Lockheed Martin",
    "location": "Fort Meade, MD",
    "metro": "Washington DC",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996476480602",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996476481248",
    "posted": "2026-08-24",
    "sources": [
     "회사/eightfold"
@@ -6747,7 +6753,7 @@
    ],
    "remote": false,
    "first_seen": "2026-09-17",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-16",
    "group": "연구소",
    "company_key": "The Aerospace Corporation"
   },
@@ -6998,7 +7004,7 @@
    "company": "STR",
    "location": "Woburn, MA",
    "metro": "Boston",
-   "url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4729251006",
+   "url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4712466006",
    "posted": "2026-09-15",
    "sources": [
     "회사/greenhouse"
@@ -7952,7 +7958,7 @@
    ],
    "remote": false,
    "first_seen": "2026-09-22",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-12-16",
    "group": "방산",
    "company_key": "RTX / Raytheon"
   },
@@ -9551,7 +9557,7 @@
    "company": "Lockheed Martin",
    "location": "Hanover, MD",
    "metro": "Washington DC",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477183744",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477184490",
    "posted": "2026-10-05",
    "sources": [
     "회사/eightfold"
@@ -9906,9 +9912,9 @@
    "id": "rfewanalyst|caci|washingtondc",
    "title": "RF EW Analyst",
    "company": "CACI",
-   "location": "Aberdeen Proving Ground, MD",
+   "location": "AKZ ABERDEEN PROVING GROUND MD",
    "metro": "Washington DC",
-   "url": "https://caci.eightfold.ai/careers/job/1443153838927",
+   "url": "https://caci.eightfold.ai/careers/job/1443154359246",
    "posted": "2026-10-06",
    "sources": [
     "회사/eightfold"
@@ -11360,7 +11366,7 @@
    "flags": [],
    "remote": false,
    "first_seen": "2026-10-16",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "group": "RF·통신",
    "company_key": "Apple"
   },
@@ -13996,7 +14002,7 @@
    "company": "CACI",
    "location": "Aberdeen Proving Ground, MD",
    "metro": "Washington DC",
-   "url": "https://caci.eightfold.ai/careers/job/1443154168854",
+   "url": "https://caci.eightfold.ai/careers/job/1443154772830",
    "posted": "2026-10-26",
    "sources": [
     "회사/eightfold"
@@ -25886,6 +25892,7 @@
    "url": "https://jobs.northropgrumman.com/careers/job/1340075876091",
    "posted": "2026-12-14",
    "sources": [
+    "Adzuna",
     "회사/eightfold"
    ],
    "flags": [],
@@ -26182,6 +26189,96 @@
    "last_seen": "2026-12-16",
    "group": "연구소",
    "company_key": "MITRE"
+  },
+  "rfsystemsintegrationengineer|figure|sfbayarea": {
+   "id": "rfsystemsintegrationengineer|figure|sfbayarea",
+   "title": "RF Systems Integration Engineer",
+   "company": "Figure",
+   "location": "San Jose, Santa Clara County, California",
+   "metro": "SF Bay Area",
+   "url": "https://www.adzuna.com/details/6005870011?utm_medium=api&utm_source=d677d981",
+   "posted": "2026-12-16",
+   "sources": [
+    "Adzuna"
+   ],
+   "flags": [],
+   "remote": false,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "group": "",
+   "company_key": null
+  },
+  "rfsystemsengineermerrimacknh|michaelpage|boston": {
+   "id": "rfsystemsengineermerrimacknh|michaelpage|boston",
+   "title": "RF Systems Engineer - Merrimack, NH",
+   "company": "Michael Page",
+   "location": "Merrimack, Hillsborough County, New Hampshire",
+   "metro": "Boston",
+   "url": "https://www.adzuna.com/details/6006476527?utm_medium=api&utm_source=d677d981",
+   "posted": "2026-12-16",
+   "sources": [
+    "Adzuna"
+   ],
+   "flags": [],
+   "remote": false,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "group": "",
+   "company_key": null
+  },
+  "seniorelectromagneticpulseempengineersignonbonuseligible|amentum|washingtondc": {
+   "id": "seniorelectromagneticpulseempengineersignonbonuseligible|amentum|washingtondc",
+   "title": "Senior Electromagnetic Pulse (EMP) Engineer - Sign-on Bonus Eligible",
+   "company": "Amentum",
+   "location": "Dahlgren, King George County, Virginia",
+   "metro": "Washington DC",
+   "url": "https://www.adzuna.com/details/6006335208?utm_medium=api&utm_source=d677d981",
+   "posted": "2026-12-16",
+   "sources": [
+    "Adzuna"
+   ],
+   "flags": [],
+   "remote": false,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "group": "방산",
+   "company_key": "Amentum"
+  },
+  "engineerprincipalengineerrfmicrowavedesignskillbridgeconversion|northropgrum|washingtondc": {
+   "id": "engineerprincipalengineerrfmicrowavedesignskillbridgeconversion|northropgrum|washingtondc",
+   "title": "Engineer/Principal Engineer RF Microwave Design - SkillBridge Conversion",
+   "company": "Northrop Grumman",
+   "location": "Baltimore, Maryland",
+   "metro": "Washington DC",
+   "url": "https://jobs.northropgrumman.com/careers/job/1340071547271",
+   "posted": "2026-12-16",
+   "sources": [
+    "회사/eightfold"
+   ],
+   "flags": [],
+   "remote": false,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "group": "방산",
+   "company_key": "Northrop Grumman"
+  },
+  "seniorantennaelectromagneticsengineer|mitre|boston": {
+   "id": "seniorantennaelectromagneticsengineer|mitre|boston",
+   "title": "Senior Antenna/Electromagnetics Engineer",
+   "company": "MITRE",
+   "location": "Bedford, Massachusetts / McLean, Virginia",
+   "metro": "Boston",
+   "url": "https://mitre.wd5.myworkdayjobs.com/MITRE/job/Bedford-MA/Senior-Antenna-Electromagnetics-Engineer_R116369-1/apply",
+   "posted": "2026-08-28",
+   "sources": [
+    "회사/phenom"
+   ],
+   "flags": [],
+   "remote": false,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "group": "연구소",
+   "company_key": "MITRE"
   }
  },
  "backfilled": "2026-09-17",
@@ -26309,12 +26406,6 @@
   "Anduril": {
    "greenhouse": "andurilindustries"
   },
-  "Qualcomm": {
-   "eightfold": {
-    "host": "qualcomm.eightfold.ai",
-    "domain": "qualcomm.com"
-   }
-  },
   "Leidos": {
    "radancy": "https://careers.leidos.com"
   },
@@ -26323,6 +26414,9 @@
     "host": "lockheedmartin.eightfold.ai",
     "domain": "lockheedmartin.com"
    }
+  },
+  "Sandia National Laboratories": {
+   "jobsyn": "sandia.jobs"
   }
  },
  "company_status": [
@@ -26332,14 +26426,14 @@
    "status": "ok",
    "via": "eightfold",
    "source": "{\"host\": \"lockheedmartin.eightfold.ai\", \"domain\": \"lockheedmartin.com\"}",
-   "count": 117,
-   "seconds": 566,
+   "count": 118,
+   "seconds": 376,
    "in_metro": 20,
    "other_locations": [
     "Fort Worth, TX",
     "Grand Prairie, TX",
-    "Marietta, GA / Palmdale, CA",
-    "Littleton, CO"
+    "Marietta, GA",
+    "Marietta, GA / Palmdale, CA"
    ]
   },
   {
@@ -26361,7 +26455,7 @@
    "via": "eightfold",
    "source": "{\"host\": \"jobs.northropgrumman.com\", \"domain\": \"ngc.com\"}",
    "count": 73,
-   "seconds": 256,
+   "seconds": 255,
    "in_metro": 40,
    "other_locations": [
     "Plymouth, Minnesota",
@@ -26393,7 +26487,7 @@
    "source": "",
    "count": 0,
    "error": "workday: Workday HTTP 429",
-   "seconds": 3,
+   "seconds": 0,
    "in_metro": 0,
    "other_locations": []
   },
@@ -26403,13 +26497,13 @@
    "status": "ok",
    "via": "phenom",
    "source": "https://jobs.baesystems.com/global/en",
-   "count": 16,
+   "count": 15,
    "seconds": 358,
    "in_metro": 8,
    "other_locations": [
-    "Westminster, Colorado",
     "Wayne, New Jersey",
-    "Austin, Texas"
+    "Austin, Texas",
+    "Westminster, Colorado"
    ]
   },
   {
@@ -26436,7 +26530,7 @@
    "source": "",
    "count": 0,
    "error": "workday: Workday HTTP 429",
-   "seconds": 0,
+   "seconds": 3,
    "in_metro": 0,
    "other_locations": []
   },
@@ -26447,7 +26541,7 @@
    "via": "successfactors",
    "source": "https://jobs.hii-tsd.com",
    "count": 20,
-   "seconds": 21,
+   "seconds": 22,
    "in_metro": 6,
    "other_locations": [
     "Syracuse, NY, New York",
@@ -26464,7 +26558,7 @@
    "source": "",
    "count": 0,
    "error": "채용 시스템을 찾지 못함",
-   "seconds": 8,
+   "seconds": 9,
    "in_metro": 0,
    "other_locations": []
   },
@@ -26490,7 +26584,7 @@
    "source": "",
    "count": 0,
    "error": "workday: Workday HTTP 429",
-   "seconds": 6,
+   "seconds": 3,
    "in_metro": 0,
    "other_locations": []
   },
@@ -26502,7 +26596,7 @@
    "source": "",
    "count": 0,
    "error": "채용 시스템을 찾지 못함",
-   "seconds": 1,
+   "seconds": 5,
    "in_metro": 0,
    "other_locations": []
   },
@@ -26512,8 +26606,8 @@
    "status": "ok",
    "via": "radancy",
    "source": "https://careers.leidos.com",
-   "count": 29,
-   "seconds": 24,
+   "count": 30,
+   "seconds": 19,
    "in_metro": 6,
    "other_locations": [
     "Huntsville, AL",
@@ -26530,7 +26624,7 @@
    "source": "",
    "count": 0,
    "error": "ttcportals: TTC HTTP 403",
-   "seconds": 3,
+   "seconds": 6,
    "in_metro": 0,
    "other_locations": []
   },
@@ -26540,14 +26634,14 @@
    "status": "ok",
    "via": "eightfold",
    "source": "{\"host\": \"caci.eightfold.ai\", \"domain\": \"caci.com\"}",
-   "count": 27,
-   "seconds": 72,
+   "count": 28,
+   "seconds": 75,
    "in_metro": 18,
    "other_locations": [
     "Florham Park, NJ",
     "Portsmouth, VA",
-    "Melbourne, FL",
-    "International - Australia"
+    "Windsor Mill, MD",
+    "Albuquerque, NM"
    ]
   },
   {
@@ -26558,7 +26652,7 @@
    "source": "",
    "count": 0,
    "error": "workday: Workday HTTP 429",
-   "seconds": 3,
+   "seconds": 0,
    "in_metro": 0,
    "other_locations": []
   },
@@ -26570,7 +26664,7 @@
    "source": "",
    "count": 0,
    "error": "workday: Workday HTTP 429; phenom: Phenom HTTP 404",
-   "seconds": 6,
+   "seconds": 9,
    "in_metro": 0,
    "other_locations": []
   },
@@ -26610,7 +26704,7 @@
    "source": "",
    "count": 0,
    "error": "workday: Workday HTTP 429; workday: Workday HTTP 429",
-   "seconds": 3,
+   "seconds": 9,
    "in_metro": 0,
    "other_locations": []
   },
@@ -26621,7 +26715,7 @@
    "via": "jibe",
    "source": "https://careers.gov2x.com",
    "count": 3,
-   "seconds": 21,
+   "seconds": 22,
    "in_metro": 2,
    "other_locations": [
     "Wahiawa, Hawaii"
@@ -26659,7 +26753,7 @@
    "source": "",
    "count": 0,
    "error": "workday: Workday HTTP 429",
-   "seconds": 6,
+   "seconds": 9,
    "in_metro": 0,
    "other_locations": []
   },
@@ -26708,7 +26802,7 @@
    "via": "jibe",
    "source": "https://jobs.echostar.com",
    "count": 0,
-   "seconds": 24,
+   "seconds": 25,
    "in_metro": 0,
    "other_locations": []
   },
@@ -26719,7 +26813,7 @@
    "via": "successfactors",
    "source": "https://careers.sessd.com",
    "count": 1,
-   "seconds": 15,
+   "seconds": 19,
    "in_metro": 1,
    "other_locations": []
   },
@@ -26729,7 +26823,7 @@
    "status": "ok",
    "via": "greenhouse",
    "source": "andurilindustries",
-   "count": 115,
+   "count": 117,
    "seconds": 0,
    "in_metro": 2,
    "other_locations": [
@@ -26747,7 +26841,7 @@
    "source": "",
    "count": 0,
    "error": "lever: Lever 공고 0건",
-   "seconds": 1,
+   "seconds": 0,
    "in_metro": 0,
    "other_locations": []
   },
@@ -26785,7 +26879,7 @@
    "source": "",
    "count": 0,
    "error": "workday: Workday HTTP 429",
-   "seconds": 52,
+   "seconds": 53,
    "in_metro": 0,
    "other_locations": []
   },
@@ -26796,7 +26890,7 @@
    "via": "lever",
    "source": "palantir",
    "count": 0,
-   "seconds": 5,
+   "seconds": 4,
    "in_metro": 0,
    "other_locations": []
   },
@@ -26841,7 +26935,7 @@
    "source": "",
    "count": 0,
    "error": "greenhouse: Greenhouse HTTP 404; ashby: Ashby HTTP 404; lever: Lever HTTP 404",
-   "seconds": 3,
+   "seconds": 1,
    "in_metro": 0,
    "other_locations": []
   },
@@ -26866,8 +26960,8 @@
    "seconds": 0,
    "in_metro": 15,
    "other_locations": [
-    "Atlanta, GA",
     "Dayton, OH",
+    "Atlanta, GA",
     "Melbourne, FL",
     "Atlanta"
    ]
@@ -26897,14 +26991,15 @@
   {
    "name": "Sandia National Laboratories",
    "group": "연구소",
-   "status": "fail",
-   "via": "",
-   "source": "",
-   "count": 0,
-   "error": "jobsyn: DirectEmployers HTTP 504",
-   "seconds": 18,
+   "status": "ok",
+   "via": "jobsyn",
+   "source": "sandia.jobs",
+   "count": 6,
+   "seconds": 16,
    "in_metro": 0,
-   "other_locations": []
+   "other_locations": [
+    "Albuquerque, NM"
+   ]
   },
   {
    "name": "Draper",
@@ -26914,7 +27009,7 @@
    "source": "",
    "count": 0,
    "error": "workday: Workday HTTP 429",
-   "seconds": 6,
+   "seconds": 9,
    "in_metro": 0,
    "other_locations": []
   },
@@ -26926,10 +27021,11 @@
    "source": "https://careers.mitre.org/us/en",
    "count": 14,
    "seconds": 358,
-   "in_metro": 12,
+   "in_metro": 11,
    "other_locations": [
     "Huntsville, Alabama",
-    "Boulder, Colorado"
+    "Boulder, Colorado",
+    "Colorado Springs, Colorado"
    ]
   },
   {
@@ -26952,7 +27048,7 @@
    "source": "",
    "count": 0,
    "error": "workday: Workday HTTP 429",
-   "seconds": 3,
+   "seconds": 5,
    "in_metro": 0,
    "other_locations": []
   },
@@ -26963,7 +27059,7 @@
    "via": "icims",
    "source": "https://careers-sri.icims.com",
    "count": 1,
-   "seconds": 18,
+   "seconds": 15,
    "in_metro": 0,
    "other_locations": [
     "Ann Arbor, MI"
@@ -26977,7 +27073,7 @@
    "source": "",
    "count": 0,
    "error": "채용 시스템을 찾지 못함",
-   "seconds": 0,
+   "seconds": 3,
    "in_metro": 0,
    "other_locations": []
   },
@@ -27003,7 +27099,7 @@
    "source": "",
    "count": 0,
    "error": "채용 시스템을 찾지 못함",
-   "seconds": 0,
+   "seconds": 4,
    "in_metro": 0,
    "other_locations": []
   },
@@ -27025,8 +27121,8 @@
    "status": "ok",
    "via": "apple",
    "source": "true",
-   "count": 78,
-   "seconds": 79,
+   "count": 77,
+   "seconds": 78,
    "in_metro": 5,
    "other_locations": [
     "Waltham",
@@ -27038,18 +27134,14 @@
   {
    "name": "Qualcomm",
    "group": "RF·통신",
-   "status": "ok",
-   "via": "eightfold",
-   "source": "{\"host\": \"qualcomm.eightfold.ai\", \"domain\": \"qualcomm.com\"}",
-   "count": 45,
-   "seconds": 527,
-   "in_metro": 23,
-   "other_locations": [
-    "Boulder, Colorado",
-    "Hyderabad, Telangāna, India",
-    "Hsinchu City, Taiwan",
-    "Haifa, Haifa District, Israel"
-   ]
+   "status": "fail",
+   "via": "",
+   "source": "",
+   "count": 0,
+   "error": "eightfold: Eightfold pcsx HTTP 429, v2 HTTP 403; eightfold: Eightfold pcsx HTTP 429, v2 HTTP 403",
+   "seconds": 841,
+   "in_metro": 0,
+   "other_locations": []
   },
   {
    "name": "SpaceX",

@@ -1,6 +1,78 @@
 {
-"updated": "2026-12-16T05:15:07+00:00",
+"updated": "2026-12-16T20:32:56+00:00",
 "jobs": [
+{
+"id": "rfsystemsintegrationengineer|figure|sfbayarea",
+"title": "RF Systems Integration Engineer",
+"company": "Figure",
+"location": "San Jose, Santa Clara County, California",
+"metro": "SF Bay Area",
+"url": "https://www.adzuna.com/details/6005870011?utm_medium=api&utm_source=d677d981",
+"posted": "2026-12-16",
+"sources": [
+"Adzuna"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-16",
+"last_seen": "2026-12-16",
+"group": "",
+"company_key": null
+},
+{
+"id": "rfsystemsengineermerrimacknh|michaelpage|boston",
+"title": "RF Systems Engineer - Merrimack, NH",
+"company": "Michael Page",
+"location": "Merrimack, Hillsborough County, New Hampshire",
+"metro": "Boston",
+"url": "https://www.adzuna.com/details/6006476527?utm_medium=api&utm_source=d677d981",
+"posted": "2026-12-16",
+"sources": [
+"Adzuna"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-16",
+"last_seen": "2026-12-16",
+"group": "",
+"company_key": null
+},
+{
+"id": "seniorelectromagneticpulseempengineersignonbonuseligible|amentum|washingtondc",
+"title": "Senior Electromagnetic Pulse (EMP) Engineer - Sign-on Bonus Eligible",
+"company": "Amentum",
+"location": "Dahlgren, King George County, Virginia",
+"metro": "Washington DC",
+"url": "https://www.adzuna.com/details/6006335208?utm_medium=api&utm_source=d677d981",
+"posted": "2026-12-16",
+"sources": [
+"Adzuna"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-16",
+"last_seen": "2026-12-16",
+"group": "방산",
+"company_key": "Amentum"
+},
+{
+"id": "engineerprincipalengineerrfmicrowavedesignskillbridgeconversion|northropgrum|washingtondc",
+"title": "Engineer/Principal Engineer RF Microwave Design - SkillBridge Conversion",
+"company": "Northrop Grumman",
+"location": "Baltimore, Maryland",
+"metro": "Washington DC",
+"url": "https://jobs.northropgrumman.com/careers/job/1340071547271",
+"posted": "2026-12-16",
+"sources": [
+"회사/eightfold"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-16",
+"last_seen": "2026-12-16",
+"group": "방산",
+"company_key": "Northrop Grumman"
+},
 {
 "id": "seniorrfdesignengineer|teledyne|sfbayarea",
 "title": "Sr. RF Design Engineer",
@@ -182,6 +254,24 @@
 "company_key": "MITRE"
 },
 {
+"id": "seniorantennaelectromagneticsengineer|mitre|boston",
+"title": "Senior Antenna/Electromagnetics Engineer",
+"company": "MITRE",
+"location": "Bedford, Massachusetts / McLean, Virginia",
+"metro": "Boston",
+"url": "https://mitre.wd5.myworkdayjobs.com/MITRE/job/Bedford-MA/Senior-Antenna-Electromagnetics-Engineer_R116369-1/apply",
+"posted": "2026-08-28",
+"sources": [
+"회사/phenom"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-16",
+"last_seen": "2026-12-16",
+"group": "연구소",
+"company_key": "MITRE"
+},
+{
 "id": "spaceradarsystemsengineerrequirementsintegration|energyjoblin|sfbayarea",
 "title": "Space Radar Systems Engineer — Requirements & Integration",
 "company": "Energy Jobline ZR",
@@ -208,6 +298,7 @@
 "url": "https://jobs.northropgrumman.com/careers/job/1340075876091",
 "posted": "2026-12-14",
 "sources": [
+"Adzuna",
 "회사/eightfold"
 ],
 "flags": [],
@@ -12218,7 +12309,7 @@
 "company": "CACI",
 "location": "Aberdeen Proving Ground, MD",
 "metro": "Washington DC",
-"url": "https://caci.eightfold.ai/careers/job/1443154168854",
+"url": "https://caci.eightfold.ai/careers/job/1443154772830",
 "posted": "2026-10-26",
 "sources": [
 "회사/eightfold"
@@ -14852,7 +14943,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-10-16",
-"last_seen": "2026-12-15",
+"last_seen": "2026-12-16",
 "group": "RF·통신",
 "company_key": "Apple"
 },
@@ -16473,9 +16564,9 @@
 "id": "rfewanalyst|caci|washingtondc",
 "title": "RF EW Analyst",
 "company": "CACI",
-"location": "Aberdeen Proving Ground, MD",
+"location": "AKZ ABERDEEN PROVING GROUND MD",
 "metro": "Washington DC",
-"url": "https://caci.eightfold.ai/careers/job/1443153838927",
+"url": "https://caci.eightfold.ai/careers/job/1443154359246",
 "posted": "2026-10-06",
 "sources": [
 "회사/eightfold"
@@ -16668,7 +16759,7 @@
 "company": "Lockheed Martin",
 "location": "Hanover, MD",
 "metro": "Washington DC",
-"url": "https://lockheedmartin.eightfold.ai/careers/job/996477183744",
+"url": "https://lockheedmartin.eightfold.ai/careers/job/996477184490",
 "posted": "2026-10-05",
 "sources": [
 "회사/eightfold"
@@ -18189,7 +18280,7 @@
 ],
 "remote": false,
 "first_seen": "2026-09-22",
-"last_seen": "2026-11-18",
+"last_seen": "2026-12-16",
 "group": "방산",
 "company_key": "RTX / Raytheon"
 },
@@ -19717,7 +19808,7 @@
 ],
 "remote": false,
 "first_seen": "2026-09-17",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-16",
 "group": "방산",
 "company_key": "RTX / Raytheon"
 },
@@ -19772,7 +19863,7 @@
 "company": "STR",
 "location": "Woburn, MA",
 "metro": "Boston",
-"url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4729251006",
+"url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4712466006",
 "posted": "2026-09-15",
 "sources": [
 "회사/greenhouse"
@@ -21239,7 +21330,7 @@
 "company": "Lockheed Martin",
 "location": "Fort Meade, MD",
 "metro": "Washington DC",
-"url": "https://lockheedmartin.eightfold.ai/careers/job/996476480602",
+"url": "https://lockheedmartin.eightfold.ai/careers/job/996476481248",
 "posted": "2026-08-24",
 "sources": [
 "회사/eightfold"
@@ -21768,7 +21859,7 @@
 ],
 "remote": false,
 "first_seen": "2026-09-17",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-16",
 "group": "연구소",
 "company_key": "The Aerospace Corporation"
 },

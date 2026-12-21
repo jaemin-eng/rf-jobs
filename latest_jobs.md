@@ -1,36 +1,28 @@
-# 새 RF/Antenna/EMC 공고 — 2026-12-20 16:15
+# 새 RF/Antenna/EMC 공고 — 2026-12-21 20:20
 
-총 **18건**
+총 **10건**
 
 ## Boston (2)
 
 | 게시일 | 직무 | 회사 | 위치 | 출처 | 비고 |
 |---|---|---|---|---|---|
-| 2026-12-19 | [Senior Principal II RF Engineer](https://www.adzuna.com/land/ad/6011401096?se=ZjHLI4788RGfLuwQO5t2CQ&utm_medium=api&utm_source=d677d981&v=18D3D0F52A935B672FF38E2778C7C2B70BAEEE20) | BAE Systems | Nashua, Hillsborough County, New Hampshire | Adzuna |  |
-| 2026-12-19 | [Principal Radar Systems Engineer Lead](https://www.adzuna.com/land/ad/6010623395?se=GnfWUI788RGxbO_AxlICjg&utm_medium=api&utm_source=d677d981&v=D78E4267E782D2F87B129E3CB04810EE9716F25C) | RTX / Raytheon | Woburn, Middlesex County, Massachusetts | Adzuna | 🔐 클리어런스 |
+| 2026-12-21 | [Radio Frequency Engineer Asc - E1](https://lockheedmartin.eightfold.ai/careers/job/996478693420) | Lockheed Martin | Chelmsford, MA | 회사/eightfold |  |
+| 2026-12-14 | [Senior Electrical Engineer, RF & Digital Test Systems](https://www.jobleads.com/us/job/senior-electrical-engineer-rf-digital-test-systems--andover--e342f695dcb9f3aa7e8be05efc2a8188d) | Energy Jobline ZR | Andover, MA | JSearch/JobLeads |  |
 
-## San Diego (10)
-
-| 게시일 | 직무 | 회사 | 위치 | 출처 | 비고 |
-|---|---|---|---|---|---|
-| 2026-12-17 | [Wireless SoC RF Integration and Validation Engineer](https://www.adzuna.com/details/6008181153?utm_medium=api&utm_source=d677d981) | Apple | San Diego, San Diego County, California | Adzuna |  |
-| 2026-12-11 | [Wireless Firmware Engineer](https://qualcomm.eightfold.ai/careers/job/446721161553) | Qualcomm | San Diego, California | 회사/eightfold |  |
-| 2026-09-18 | [RF/Analog Design/Mixed-Signal Engineering Internship – Summer 2027](https://qualcomm.eightfold.ai/careers/job/446720740912) | Qualcomm | San Diego, California / Tempe, Arizona / Irvine, California / Santa Clara, California | 회사/eightfold |  |
-| 2026-09-18 | [#Wireless S/w Engineer](https://qualcomm.eightfold.ai/careers/job/446721159541) | Qualcomm | San Diego, California | 회사/eightfold |  |
-| 2026-09-18 | [Wireless Systems Engineering Internship - Summer 2027](https://qualcomm.eightfold.ai/careers/job/446720740637) | Qualcomm | San Diego, California / Boxborough, Massachusetts / New Jersey / Santa Clara, California | 회사/eightfold |  |
-| 2026-09-17 | [Sr. Engineer, RF Test Development](https://qualcomm.eightfold.ai/careers/job/446720710075) | Qualcomm | San Diego, California | 회사/eightfold |  |
-| 2026-09-17 | [Sr. Post-Silicon Validation Engineer, RF/Mixed-Signal](https://qualcomm.eightfold.ai/careers/job/446720710088) | Qualcomm | San Diego, California | 회사/eightfold |  |
-| 2026-09-17 | [Staff Tech Modem Software RF Engineer](https://qualcomm.eightfold.ai/careers/job/446721085221) | Qualcomm | San Diego, California | 회사/eightfold |  |
-| 2026-09-17 | [RF Product and Bench Test Engineer, Staff](https://qualcomm.eightfold.ai/careers/job/446718350883) | Qualcomm | San Diego, California | 회사/eightfold |  |
-| 2026-09-17 | [Sr/Staff RFIC Design Engineer](https://qualcomm.eightfold.ai/careers/job/446720962359) | Qualcomm | San Diego, California | 회사/eightfold |  |
-
-## Washington DC (6)
+## San Diego (4)
 
 | 게시일 | 직무 | 회사 | 위치 | 출처 | 비고 |
 |---|---|---|---|---|---|
-| 2026-12-19 | [Staff RF Systems Engineer](https://www.adzuna.com/land/ad/6011242220?se=cmAsVY788RGDYYfaVJH30w&utm_medium=api&utm_source=d677d981&v=4D69CECD8740B9745EC28B714BCA32503BE04A95) | Northrop Grumman | Druid, Baltimore, Maryland | Adzuna |  |
-| 2026-12-15 | [Principal/Sr. Principal RF Hardware Subsystem Integration and Test Engineers](https://jobs.northropgrumman.com/careers/job/1340073609251) | Northrop Grumman | Baltimore, Maryland | 회사/eightfold |  |
-| 2026-12-06 | [Principal RF Communications Systems Engineer](https://careers.sessd.com/job/Reston-Principal-RF-Communications-Systems-Engineer-VA-20191/1399731600/) | SES Space & Defense | Reston, VA, US, 20191 | 회사/successfactors |  |
-| 2026-11-23 | [Principal / Sr. Principal RF Microwave Design Engineer](https://jobs.northropgrumman.com/careers/job/1340075375524) | Northrop Grumman | Annapolis Junction, Maryland / Linthicum, Maryland | 회사/eightfold |  |
-| 2026-10-30 | [Principal/Sr. Principal RF Microwave/Mixed Signal Design Engineer](https://jobs.northropgrumman.com/careers/job/1340075076710) | Northrop Grumman | Baltimore, Maryland | 회사/eightfold |  |
-| 2026-09-15 | [Wireless Signal Processing Engineer, Principal](https://mitre.wd5.myworkdayjobs.com/MITRE/job/McLean-VA/Wireless-Signal-Processing-Engineer--Principal_R117504-1/apply) | MITRE | McLean, Virginia / Bedford, Massachusetts | 회사/phenom |  |
+| 2026-12-18 | [Engineer, RFIC Design](https://jobs.murata.com/pSemi/job/San-Diego-Engineer%2C-RFIC-Design-CA-92101/1460159700/) | Murata America | San Diego, CA | JSearch/Murata Careers |  |
+| 2026-12-17 | [Sr Radio Frequency Integrated Circuit (RFIC) Design Engineer](https://bandana.com/jobs/b79f47e1-10f0-4066-a269-c5272d514789) | Qualcomm | San Diego, CA | JSearch/Bandana |  |
+| 2026-12-15 | [Senior RF Engineer](https://us.jobrapido.com/jobpreview/6136568339234816000) | VirtualVocations | Vista, CA | JSearch/Jobrapido |  |
+| 2026-12-14 | [Senior RF Product Engineer — Secret DoD Clearance](https://www.jobleads.com/us/job/senior-rf-product-engineer-secret-dod-clearance--san-diego--edea6485008c027aab03a355c1a1685bd) | RTX / Raytheon | San Diego, CA | JSearch/JobLeads |  |
+
+## Washington DC (4)
+
+| 게시일 | 직무 | 회사 | 위치 | 출처 | 비고 |
+|---|---|---|---|---|---|
+| 2026-12-21 | [RF Engineer/Specialist](https://www.linkedin.com/jobs/view/rf-engineer-specialist-at-bae-systems-inc-4503103966) | BAE Systems | Sterling, VA | JSearch/LinkedIn |  |
+| 2026-12-21 | [RF Modeling & Simulation Engineer](https://www.adzuna.com/land/ad/6015551264?se=mIXOJXr98RGnXsKDd3zf8A&utm_medium=api&utm_source=d677d981&v=B0ED7CD8F3D1BCD7B80F8EFD411DA8F2B0A8B856) | SAIC | Chantilly, Fairfax County, Virginia | Adzuna |  |
+| 2026-12-17 | [RF Analyst  Senior](https://bandana.com/jobs/5ed3ece7-8fa0-41a1-9e25-0861ba3c5691) | KBR | Chantilly, VA | JSearch/Bandana | 🔐 클리어런스 |
+| 2026-12-14 | [RF and Network Analysis Engineer, Regulatory (Starlink) at SPACE EXPLORATION TECHNOLOGIES CORP Washington DC](https://sincitymontreal.com/opportunity/job/rf-and-network-analysis-engineer-regulatory-starlink-at-space-exploration-technologies-corp-washington-dc-eUEvZldiMWNBd05vR1pod214RnVQNmY4aVE9PQ==) | SPACE EXPLORATION TECHNOLOGIES CORP | Washington, DC | JSearch/Sincity Montreal |  |

@@ -1,28 +1,35 @@
-# 새 RF/Antenna/EMC 공고 — 2026-12-21 20:20
+# 새 RF/Antenna/EMC 공고 — 2026-12-22 18:08
 
-총 **10건**
+총 **12건**
 
-## Boston (2)
-
-| 게시일 | 직무 | 회사 | 위치 | 출처 | 비고 |
-|---|---|---|---|---|---|
-| 2026-12-21 | [Radio Frequency Engineer Asc - E1](https://lockheedmartin.eightfold.ai/careers/job/996478693420) | Lockheed Martin | Chelmsford, MA | 회사/eightfold |  |
-| 2026-12-14 | [Senior Electrical Engineer, RF & Digital Test Systems](https://www.jobleads.com/us/job/senior-electrical-engineer-rf-digital-test-systems--andover--e342f695dcb9f3aa7e8be05efc2a8188d) | Energy Jobline ZR | Andover, MA | JSearch/JobLeads |  |
-
-## San Diego (4)
+## Boston (4)
 
 | 게시일 | 직무 | 회사 | 위치 | 출처 | 비고 |
 |---|---|---|---|---|---|
-| 2026-12-18 | [Engineer, RFIC Design](https://jobs.murata.com/pSemi/job/San-Diego-Engineer%2C-RFIC-Design-CA-92101/1460159700/) | Murata America | San Diego, CA | JSearch/Murata Careers |  |
-| 2026-12-17 | [Sr Radio Frequency Integrated Circuit (RFIC) Design Engineer](https://bandana.com/jobs/b79f47e1-10f0-4066-a269-c5272d514789) | Qualcomm | San Diego, CA | JSearch/Bandana |  |
-| 2026-12-15 | [Senior RF Engineer](https://us.jobrapido.com/jobpreview/6136568339234816000) | VirtualVocations | Vista, CA | JSearch/Jobrapido |  |
-| 2026-12-14 | [Senior RF Product Engineer — Secret DoD Clearance](https://www.jobleads.com/us/job/senior-rf-product-engineer-secret-dod-clearance--san-diego--edea6485008c027aab03a355c1a1685bd) | RTX / Raytheon | San Diego, CA | JSearch/JobLeads |  |
+| 2026-12-22 | [RF Engineer - Aerospace - Manchester, NH](https://www.adzuna.com/details/6017196354?utm_medium=api&utm_source=d677d981) | Michael Page | Manchester, Hillsborough County, New Hampshire | Adzuna |  |
+| 2026-12-21 | [Cyber RF Hardware Engineer](https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4737881006) | STR | Woburn, MA | 회사/greenhouse |  |
+| 2026-12-17 | [RF Engineer 01886](https://www.jobilize.com/job/us-ma-westford-rf-engineer-01886-adecco-hiring-now-job-immediately) | Adecco | Westford, MA | JSearch/Jobilize | 🔐 클리어런스 |
+| 2026-12-13 | [Radio Frequency Engineer Stf - E4](https://www.adzuna.com/land/ad/6002589947?se=yMpMijD-8RGnXsKDd3zf8A&utm_medium=api&utm_source=d677d981&v=D802DF6207ADDA7ADE721F93072191485B2D1A02) | Lockheed Martin | Andover, Essex County, Massachusetts | Adzuna |  |
 
-## Washington DC (4)
+## SF Bay Area (2)
 
 | 게시일 | 직무 | 회사 | 위치 | 출처 | 비고 |
 |---|---|---|---|---|---|
-| 2026-12-21 | [RF Engineer/Specialist](https://www.linkedin.com/jobs/view/rf-engineer-specialist-at-bae-systems-inc-4503103966) | BAE Systems | Sterling, VA | JSearch/LinkedIn |  |
-| 2026-12-21 | [RF Modeling & Simulation Engineer](https://www.adzuna.com/land/ad/6015551264?se=mIXOJXr98RGnXsKDd3zf8A&utm_medium=api&utm_source=d677d981&v=B0ED7CD8F3D1BCD7B80F8EFD411DA8F2B0A8B856) | SAIC | Chantilly, Fairfax County, Virginia | Adzuna |  |
-| 2026-12-17 | [RF Analyst  Senior](https://bandana.com/jobs/5ed3ece7-8fa0-41a1-9e25-0861ba3c5691) | KBR | Chantilly, VA | JSearch/Bandana | 🔐 클리어런스 |
-| 2026-12-14 | [RF and Network Analysis Engineer, Regulatory (Starlink) at SPACE EXPLORATION TECHNOLOGIES CORP Washington DC](https://sincitymontreal.com/opportunity/job/rf-and-network-analysis-engineer-regulatory-starlink-at-space-exploration-technologies-corp-washington-dc-eUEvZldiMWNBd05vR1pod214RnVQNmY4aVE9PQ==) | SPACE EXPLORATION TECHNOLOGIES CORP | Washington, DC | JSearch/Sincity Montreal |  |
+| 2026-12-21 | [Radio Frequency Design Engineer](https://www.linkedin.com/jobs/view/radio-frequency-design-engineer-at-harvey-nash-4504027780) | Harvey Nash | Newark, CA | JSearch/LinkedIn |  |
+| 2026-12-10 | [RF Modeling Systems Engineer](https://jobs.apple.com/en-us/details/200695966/rf-modeling-systems-engineer) | Apple | San Francisco Bay Area | 회사/apple |  |
+
+## San Diego (3)
+
+| 게시일 | 직무 | 회사 | 위치 | 출처 | 비고 |
+|---|---|---|---|---|---|
+| 2026-12-22 | [SATCOM Systems Engineer](https://www.adzuna.com/land/ad/6017147056?se=_uEYZzD-8RGyMagwGNGV9w&utm_medium=api&utm_source=d677d981&v=D33D61AEC2773B6564260B6F817A7FF9A67F144B) | Trinzic | San Diego, San Diego County, California | Adzuna |  |
+| 2026-12-22 | [Senior SATCOM Systems Engineer](https://www.adzuna.com/land/ad/6017147139?se=_uEYZzD-8RGyMagwGNGV9w&utm_medium=api&utm_source=d677d981&v=04749D75EE2D2DC5C2083E6883079D7E54FF8874) | Trinzic | San Diego, San Diego County, California | Adzuna |  |
+| 2026-12-22 | [RF DVT Engineer, Amazon Leo Silicon](https://www.adzuna.com/land/ad/6017155612?se=_uEYZzD-8RGyMagwGNGV9w&utm_medium=api&utm_source=d677d981&v=6078EE53B037A597A40C645DE9F03B1925DF932A) | Amazon | San Diego, San Diego County, California | Adzuna | 🔐 클리어런스 |
+
+## Washington DC (3)
+
+| 게시일 | 직무 | 회사 | 위치 | 출처 | 비고 |
+|---|---|---|---|---|---|
+| 2026-12-21 | [Sr. RF Engineer](https://www.adzuna.com/details/6016413053?utm_medium=api&utm_source=d677d981) | Actalent | Herndon, Fairfax County, Virginia | Adzuna |  |
+| 2026-12-17 | [RF Engineer - 30284](https://jobs.hii-tsd.com/job/Annapolis-Junction%2C-MD-RF-Engineer-30284-Virg/1431926100/) | HII Mission Technologies | Annapolis Junction, MD, Virginia | 회사/successfactors |  |
+| 2026-11-30 | [Sr. Principal Systems Engineer – Ground-Based Radar](https://jobs.northropgrumman.com/careers/job/1340074327567) | Northrop Grumman | Colorado Springs, Colorado / Baltimore, Maryland | 회사/eightfold |  |

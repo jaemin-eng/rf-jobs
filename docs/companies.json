@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T17:56:41+00:00",
+"updated": "2026-12-25T17:47:40+00:00",
 "companies": [
 {
 "name": "Lockheed Martin",
@@ -8,13 +8,13 @@
 "via": "eightfold",
 "source": "{\"host\": \"lockheedmartin.eightfold.ai\", \"domain\": \"lockheedmartin.com\"}",
 "count": 116,
-"seconds": 351,
+"seconds": 496,
 "in_metro": 24,
 "other_locations": [
 "Fort Worth, TX",
 "Grand Prairie, TX",
-"Littleton, CO",
-"Marietta, GA"
+"Marietta, GA",
+"Littleton, CO"
 ],
 "listed": 31,
 "link": "https://lockheedmartin.eightfold.ai/careers"
@@ -27,7 +27,7 @@
 "source": "",
 "count": 0,
 "error": "workday: Workday HTTP 429",
-"seconds": 117,
+"seconds": 3,
 "in_metro": 0,
 "other_locations": [],
 "listed": 85,
@@ -43,12 +43,12 @@
 "seconds": 250,
 "in_metro": 40,
 "other_locations": [
-"Rolling Meadows, Illinois",
 "Clearfield, Utah",
+"Rolling Meadows, Illinois",
 "Cincinnati, Ohio",
 "El Segundo, California"
 ],
-"listed": 82,
+"listed": 81,
 "link": "https://jobs.northropgrumman.com/careers"
 },
 {
@@ -73,7 +73,7 @@
 "source": "",
 "count": 0,
 "error": "workday: Workday HTTP 429",
-"seconds": 15,
+"seconds": 3,
 "in_metro": 0,
 "other_locations": [],
 "listed": 2,
@@ -91,8 +91,8 @@
 "other_locations": [
 "Wayne, New Jersey",
 "Austin, Texas",
-"Westminster, Colorado",
-"Endicott, New York"
+"Huntsville, Alabama",
+"Westminster, Colorado"
 ],
 "listed": 58,
 "link": "https://jobs.baesystems.com/global/en"
@@ -123,7 +123,7 @@
 "source": "",
 "count": 0,
 "error": "workday: Workday HTTP 429",
-"seconds": 33,
+"seconds": 0,
 "in_metro": 0,
 "other_locations": [],
 "listed": 0,
@@ -136,7 +136,7 @@
 "via": "successfactors",
 "source": "https://jobs.hii-tsd.com",
 "count": 21,
-"seconds": 27,
+"seconds": 25,
 "in_metro": 6,
 "other_locations": [
 "Syracuse, NY, New York",
@@ -155,7 +155,7 @@
 "source": "",
 "count": 0,
 "error": "채용 시스템을 찾지 못함",
-"seconds": 9,
+"seconds": 6,
 "in_metro": 0,
 "other_locations": [],
 "listed": 0,
@@ -185,7 +185,7 @@
 "source": "",
 "count": 0,
 "error": "workday: Workday HTTP 429",
-"seconds": 3,
+"seconds": 5,
 "in_metro": 0,
 "other_locations": [],
 "listed": 0,
@@ -199,7 +199,7 @@
 "source": "",
 "count": 0,
 "error": "채용 시스템을 찾지 못함",
-"seconds": 0,
+"seconds": 1,
 "in_metro": 0,
 "other_locations": [],
 "listed": 0,
@@ -211,9 +211,9 @@
 "status": "ok",
 "via": "radancy",
 "source": "https://careers.leidos.com",
-"count": 26,
+"count": 28,
 "seconds": 21,
-"in_metro": 5,
+"in_metro": 6,
 "other_locations": [
 "Huntsville, AL",
 "Scott Air Force Base, Saint Clair, IL",
@@ -230,10 +230,10 @@
 "source": "",
 "count": 0,
 "error": "ttcportals: TTC HTTP 403",
-"seconds": 6,
+"seconds": 5,
 "in_metro": 0,
 "other_locations": [],
-"listed": 15,
+"listed": 16,
 "link": "https://jobs.saic.com/search/jobs"
 },
 {
@@ -243,7 +243,7 @@
 "via": "eightfold",
 "source": "{\"host\": \"caci.eightfold.ai\", \"domain\": \"caci.com\"}",
 "count": 27,
-"seconds": 76,
+"seconds": 75,
 "in_metro": 20,
 "other_locations": [
 "Florham Park, NJ",
@@ -276,7 +276,7 @@
 "source": "",
 "count": 0,
 "error": "workday: Workday HTTP 429; phenom: Phenom HTTP 404",
-"seconds": 6,
+"seconds": 9,
 "in_metro": 0,
 "other_locations": [],
 "listed": 0,
@@ -290,10 +290,10 @@
 "source": "",
 "count": 0,
 "error": "icims: HTTPSConnectionPool(host='careers-peraton.icims.com', port=443): Max retries exc; radancy: Radancy HTTP 404",
-"seconds": 6,
+"seconds": 9,
 "in_metro": 0,
 "other_locations": [],
-"listed": 6,
+"listed": 5,
 "link": "https://careers.peraton.com"
 },
 {
@@ -304,7 +304,7 @@
 "source": "",
 "count": 0,
 "error": "workday: Workday HTTP 429",
-"seconds": 29,
+"seconds": 57,
 "in_metro": 0,
 "other_locations": [],
 "listed": 0,
@@ -332,7 +332,7 @@
 "source": "",
 "count": 0,
 "error": "jibe: HTTPSConnectionPool(host='careers.gov2x.com', port=443): Max retries exceeded wi; icims: HTTPSConnectionPool(host='careers-gov2x.icims.com', port=443): Max retries excee",
-"seconds": 96,
+"seconds": 93,
 "in_metro": 0,
 "other_locations": [],
 "listed": 0,
@@ -346,7 +346,7 @@
 "source": "",
 "count": 0,
 "error": "채용 시스템을 찾지 못함",
-"seconds": 6,
+"seconds": 3,
 "in_metro": 0,
 "other_locations": [],
 "listed": 8,
@@ -360,7 +360,7 @@
 "source": "",
 "count": 0,
 "error": "채용 시스템을 찾지 못함",
-"seconds": 3,
+"seconds": 0,
 "in_metro": 0,
 "other_locations": [],
 "listed": 0,
@@ -374,7 +374,7 @@
 "source": "",
 "count": 0,
 "error": "workday: Workday HTTP 429",
-"seconds": 6,
+"seconds": 9,
 "in_metro": 0,
 "other_locations": [],
 "listed": 0,
@@ -414,7 +414,7 @@
 "source": "",
 "count": 0,
 "error": "jibe: HTTPSConnectionPool(host='careers.viasat.com', port=443): Max retries exceeded w; icims: HTTPSConnectionPool(host='careers-viasat.icims.com', port=443): Max retries exce",
-"seconds": 282,
+"seconds": 276,
 "in_metro": 0,
 "other_locations": [],
 "listed": 0,
@@ -428,7 +428,7 @@
 "source": "",
 "count": 0,
 "error": "jibe: Jibe 응답이 JSON이 아님",
-"seconds": 7,
+"seconds": 4,
 "in_metro": 0,
 "other_locations": [],
 "listed": 0,
@@ -517,7 +517,7 @@
 "source": "",
 "count": 0,
 "error": "workday: Workday HTTP 429",
-"seconds": 62,
+"seconds": 56,
 "in_metro": 0,
 "other_locations": [],
 "listed": 5,
@@ -530,7 +530,7 @@
 "via": "lever",
 "source": "palantir",
 "count": 0,
-"seconds": 1,
+"seconds": 16,
 "in_metro": 0,
 "other_locations": [],
 "listed": 0,
@@ -569,7 +569,7 @@
 "via": "ashby",
 "source": "applied",
 "count": 0,
-"seconds": 2,
+"seconds": 1,
 "in_metro": 0,
 "other_locations": [],
 "listed": 0,
@@ -583,7 +583,7 @@
 "source": "",
 "count": 0,
 "error": "greenhouse: Greenhouse HTTP 404; ashby: Ashby HTTP 404; lever: Lever HTTP 404",
-"seconds": 3,
+"seconds": 1,
 "in_metro": 0,
 "other_locations": [],
 "listed": 0,
@@ -643,7 +643,7 @@
 "seconds": 1,
 "in_metro": 2,
 "other_locations": [],
-"listed": 3,
+"listed": 2,
 "link": "https://jobs.smartrecruiters.com/LLNL"
 },
 {
@@ -689,7 +689,7 @@
 "Boulder, Colorado",
 "El Segundo, California"
 ],
-"listed": 16,
+"listed": 13,
 "link": "https://careers.mitre.org/us/en"
 },
 {
@@ -714,7 +714,7 @@
 "source": "",
 "count": 0,
 "error": "workday: Workday HTTP 429",
-"seconds": 8,
+"seconds": 105,
 "in_metro": 0,
 "other_locations": [],
 "listed": 14,
@@ -793,34 +793,38 @@
 {
 "name": "Apple",
 "group": "RF·통신",
-"status": "fail",
-"via": "",
-"source": "",
-"count": 0,
-"error": "apple: HTTPSConnectionPool(host='jobs.apple.com', port=443): Read timed out. (read time",
-"seconds": 66,
-"in_metro": 0,
-"other_locations": [],
+"status": "ok",
+"via": "apple",
+"source": "true",
+"count": 72,
+"seconds": 78,
+"in_metro": 5,
+"other_locations": [
+"Waltham",
+"Santa Clara",
+"San Diego",
+"Sunnyvale"
+],
 "listed": 84,
-"link": ""
+"link": "https://jobs.apple.com/en-us/search?search=RF"
 },
 {
 "name": "Qualcomm",
 "group": "RF·통신",
 "status": "ok",
 "via": "eightfold",
-"source": "{\"host\": \"qualcomm.eightfold.ai\", \"domain\": \"qualcomm.com\"}",
+"source": "{\"host\": \"careers.qualcomm.com\", \"domain\": \"qualcomm.com\"}",
 "count": 41,
-"seconds": 747,
+"seconds": 388,
 "in_metro": 20,
 "other_locations": [
 "Hyderabad, Telangāna, India",
-"Bangalore, India",
+"Hsinchu City, Taiwan",
 "Singapore, Central Singapore, Singapore",
-"Farnborough, United Kingdom"
+"Bangalore, India"
 ],
-"listed": 37,
-"link": "https://qualcomm.eightfold.ai/careers"
+"listed": 36,
+"link": "https://careers.qualcomm.com/careers"
 },
 {
 "name": "SpaceX",

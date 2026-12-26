@@ -1,4 +1,4 @@
-# 새 RF/Antenna/EMC 공고 — 2026-12-25 17:47
+# 새 RF/Antenna/EMC 공고 — 2026-12-26 17:02
 
 총 **3건**
 
@@ -6,16 +6,11 @@
 
 | 게시일 | 직무 | 회사 | 위치 | 출처 | 비고 |
 |---|---|---|---|---|---|
-| 2026-12-19 | [RF / Microwave Electrical Engineer II - Onsite](https://www.adzuna.com/land/ad/6011292137?se=vK2lCYkA8hG9T98GgRMdPQ&utm_medium=api&utm_source=d677d981&v=30791C22FAE9C0F883E231FF3C128CD116B3E538) | RTX / Raytheon | Tewksbury, Middlesex County, Massachusetts | Adzuna | 🔐 클리어런스 |
+| 2026-12-02 | [C4ISR Advanced RF (ARF) Chief Engineer](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?PageType=JobDetails&partnerid=25771&siteid=5403&jobid=304525) | BAE Systems | Hudson, New Hampshire | 회사/phenom |  |
 
-## San Diego (1)
-
-| 게시일 | 직무 | 회사 | 위치 | 출처 | 비고 |
-|---|---|---|---|---|---|
-| 2026-12-17 | [Cellular RF Firmware Engineer](https://www.adzuna.com/details/6008898020?utm_medium=api&utm_source=d677d981) | Apple | San Diego, San Diego County, California | Adzuna |  |
-
-## Washington DC (1)
+## SF Bay Area (2)
 
 | 게시일 | 직무 | 회사 | 위치 | 출처 | 비고 |
 |---|---|---|---|---|---|
-| 2026-12-24 | [ATC Specialist and Radar Install Support](https://www.adzuna.com/details/6019700168?utm_medium=api&utm_source=d677d981) | SAIC | Crystal, Arlington County, Virginia | Adzuna |  |
+| 2026-12-17 | [Electrical Integration Associate - RF (Summer 2027)](https://job-boards.greenhouse.io/astranis/jobs/4715793006) | Astranis | San Francisco, CA | 회사/greenhouse |  |
+| 2026-12-13 | [RF System Integration Engineer (Instrument Engineering)](https://www.adzuna.com/details/6002442059?utm_medium=api&utm_source=d677d981) | Apple | Cupertino, Santa Clara County, California | Adzuna |  |

@@ -1,6 +1,472 @@
 {
-"updated": "2026-12-26T17:02:07+00:00",
+"updated": "2026-12-27T17:35:31+00:00",
 "jobs": [
+{
+"id": "wirelessrfengineer|altenusa|sfbayarea",
+"title": "Wireless RF Engineer",
+"company": "Alten USA",
+"location": "Newark, Alameda County, California",
+"metro": "SF Bay Area",
+"url": "https://www.adzuna.com/details/6022757767?utm_medium=api&utm_source=d677d981",
+"posted": "2026-12-27",
+"sources": [
+"Adzuna"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-27",
+"last_seen": "2026-12-27",
+"group": "",
+"company_key": null
+},
+{
+"id": "rftestengineeramazonleo|amazon|sandiego",
+"title": "RF Test Engineer, Amazon Leo",
+"company": "Amazon",
+"location": "San Diego, San Diego County, California",
+"metro": "San Diego",
+"url": "https://www.adzuna.com/details/6022761303?utm_medium=api&utm_source=d677d981",
+"posted": "2026-12-27",
+"sources": [
+"Adzuna"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-27",
+"last_seen": "2026-12-27",
+"group": "RF·통신",
+"company_key": "Amazon"
+},
+{
+"id": "principalrfsubsystemsengineer|rtxraytheon|sfbayarea",
+"title": "Principal RF Subsystems Engineer",
+"company": "RTX / Raytheon",
+"location": "San Jose, Santa Clara County, California",
+"metro": "SF Bay Area",
+"url": "https://www.adzuna.com/land/ad/6022600163?se=riZuihkC8hG2b-p5ZLn6Ew&utm_medium=api&utm_source=d677d981&v=3C29562FFDE4D86D3220ED31E26049C147E86464",
+"posted": "2026-12-27",
+"sources": [
+"Adzuna"
+],
+"flags": [
+"🔐 클리어런스"
+],
+"remote": false,
+"first_seen": "2026-12-27",
+"last_seen": "2026-12-27",
+"group": "방산",
+"company_key": "RTX / Raytheon"
+},
+{
+"id": "advancedrfsignalprocessingengineerremoteorhybrid|codemetal|washingtondc",
+"title": "Advanced RF Signal Processing Engineer — Remote or Hybrid",
+"company": "Code Metal, Inc.",
+"location": "Washington, DC",
+"metro": "Washington DC",
+"url": "https://us.trabajo.org/job-2283-b9292de288b2809dac97d0c1a32f7d10",
+"posted": "2026-12-26",
+"sources": [
+"JSearch/Trabajo.org"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-27",
+"last_seen": "2026-12-27",
+"group": "",
+"company_key": null
+},
+{
+"id": "principalrfsubsystemsengineer|rtxraytheon|sandiego",
+"title": "Principal RF Subsystems Engineer",
+"company": "RTX / Raytheon",
+"location": "San Diego, San Diego County, California",
+"metro": "San Diego",
+"url": "https://www.adzuna.com/land/ad/6022429301?se=riZuihkC8hG2b-p5ZLn6Ew&utm_medium=api&utm_source=d677d981&v=31256A7F31564FC619F45454643BDD37810A62DE",
+"posted": "2026-12-26",
+"sources": [
+"Adzuna"
+],
+"flags": [
+"🔐 클리어런스"
+],
+"remote": false,
+"first_seen": "2026-12-27",
+"last_seen": "2026-12-27",
+"group": "방산",
+"company_key": "RTX / Raytheon"
+},
+{
+"id": "principalrfmechanicalengineer|rtxraytheon|sfbayarea",
+"title": "Principal RF Mechanical Engineer",
+"company": "RTX / Raytheon",
+"location": "San Jose, Santa Clara County, California",
+"metro": "SF Bay Area",
+"url": "https://www.adzuna.com/details/6022442859?utm_medium=api&utm_source=d677d981",
+"posted": "2026-12-26",
+"sources": [
+"Adzuna"
+],
+"flags": [
+"🔐 클리어런스"
+],
+"remote": false,
+"first_seen": "2026-12-27",
+"last_seen": "2026-12-27",
+"group": "방산",
+"company_key": "RTX / Raytheon"
+},
+{
+"id": "principalrfmechanicalengineer|rtxraytheon|sandiego",
+"title": "Principal RF Mechanical Engineer",
+"company": "RTX / Raytheon",
+"location": "San Diego, San Diego County, California",
+"metro": "San Diego",
+"url": "https://www.adzuna.com/details/6022439355?utm_medium=api&utm_source=d677d981",
+"posted": "2026-12-26",
+"sources": [
+"Adzuna"
+],
+"flags": [
+"🔐 클리어런스"
+],
+"remote": false,
+"first_seen": "2026-12-27",
+"last_seen": "2026-12-27",
+"group": "방산",
+"company_key": "RTX / Raytheon"
+},
+{
+"id": "seniorprincipalrfmechanicalengineer|rtxraytheon|sfbayarea",
+"title": "Senior Principal RF Mechanical Engineer",
+"company": "RTX / Raytheon",
+"location": "San Jose, Santa Clara County, California",
+"metro": "SF Bay Area",
+"url": "https://www.adzuna.com/details/6022429689?utm_medium=api&utm_source=d677d981",
+"posted": "2026-12-26",
+"sources": [
+"Adzuna"
+],
+"flags": [
+"🔐 클리어런스"
+],
+"remote": false,
+"first_seen": "2026-12-27",
+"last_seen": "2026-12-27",
+"group": "방산",
+"company_key": "RTX / Raytheon"
+},
+{
+"id": "lockheedmartincorporationishiringradiofrequencyengineerasce1inchel|lockheedmart|boston",
+"title": "Lockheed Martin Corporation is hiring: Radio Frequency Engineer Asc - E1 in Chel",
+"company": "Lockheed Martin",
+"location": "Chelmsford, MA",
+"metro": "Boston",
+"url": "https://www.mediabistro.com/jobs/3544352708-lockheed-martin-corporation-is-hiring-radio-frequency-engineer-asc-e1-in-chel",
+"posted": "2026-12-25",
+"sources": [
+"JSearch/Mediabistro"
+],
+"flags": [
+"🔐 클리어런스"
+],
+"remote": false,
+"first_seen": "2026-12-27",
+"last_seen": "2026-12-27",
+"group": "방산",
+"company_key": "Lockheed Martin"
+},
+{
+"id": "mmwrfanalogcircuitdesignengineer7083|taiwansemico|sandiego",
+"title": "mmW/RF/Analog Circuit Design Engineer(7083)",
+"company": "Taiwan Semiconductor Manufacturing Company Limited",
+"location": "San Diego, CA",
+"metro": "San Diego",
+"url": "https://www.ziprecruiter.com/c/TSMC/Job/Mmw-Rf-Analog-Circuit-Design-Engineer(7083)/-in-San-Diego,CA?jid=75a392023d39db8c",
+"posted": "2026-12-25",
+"sources": [
+"JSearch/ZipRecruiter"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-27",
+"last_seen": "2026-12-27",
+"group": "",
+"company_key": null
+},
+{
+"id": "fieldhardwareengineerrfdronedetection|guardianrf|washingtondc",
+"title": "Field Hardware Engineer, RF Drone Detection",
+"company": "Guardian RF Corporation",
+"location": "Washington, DC",
+"metro": "Washington DC",
+"url": "https://www.jobleads.com/us/job/field-hardware-engineer-rf-drone-detection--washington--e7803723c3e3aecaa213d3588391b7827",
+"posted": "2026-12-25",
+"sources": [
+"JSearch/JobLeads"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-27",
+"last_seen": "2026-12-27",
+"group": "",
+"company_key": null
+},
+{
+"id": "rficdesignengineerhighperformancewirelessics|muratamanufa|sandiego",
+"title": "RFIC Design Engineer, High-Performance Wireless ICs",
+"company": "Murata Manufacturing Co.",
+"location": "San Diego, CA",
+"metro": "San Diego",
+"url": "https://www.jobleads.com/us/job/rfic-design-engineer-high-performance-wireless-ics--san-diego--efe2281e3ed5defe3658ff21e460137dc",
+"posted": "2026-12-24",
+"sources": [
+"JSearch/JobLeads"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-27",
+"last_seen": "2026-12-27",
+"group": "",
+"company_key": null
+},
+{
+"id": "aerospacedefenserfsolutionsengineer|tektronix|washingtondc",
+"title": "Aerospace & Defense RF Solutions Engineer",
+"company": "Tektronix",
+"location": "Washington, DC",
+"metro": "Washington DC",
+"url": "https://www.jobleads.com/us/job/aerospace-defense-rf-solutions-engineer--washington--e2caf077693dd860535ccaa62fe65e237",
+"posted": "2026-12-24",
+"sources": [
+"JSearch/JobLeads"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-27",
+"last_seen": "2026-12-27",
+"group": "",
+"company_key": null
+},
+{
+"id": "npiengineeradvancedrfsystems|energyjoblin|sandiego",
+"title": "NPI Engineer, Advanced RF Systems",
+"company": "Energy Jobline ZR",
+"location": "San Diego, CA",
+"metro": "San Diego",
+"url": "https://us.trabajo.org/job-2283-48f7a1e85bd75aa39d2fbeeb6afaa680",
+"posted": "2026-12-23",
+"sources": [
+"JSearch/Trabajo.org"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-27",
+"last_seen": "2026-12-27",
+"group": "",
+"company_key": null
+},
+{
+"id": "rfsolutionsengineeraerospace|ralliant|washingtondc",
+"title": "RF Solutions Engineer, Aerospace",
+"company": "Ralliant",
+"location": "Washington, DC",
+"metro": "Washington DC",
+"url": "https://us.trabajo.org/job-2283-4c29629661cf2278bea51ef7a186ccd1",
+"posted": "2026-12-23",
+"sources": [
+"JSearch/Trabajo.org"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-27",
+"last_seen": "2026-12-27",
+"group": "",
+"company_key": null
+},
+{
+"id": "principalsemiconductorfabinprocessrftestengineer|rtxraytheon|boston",
+"title": "Principal Semiconductor Fab In-Process RF Test Engineer",
+"company": "RTX / Raytheon",
+"location": "Andover, MA",
+"metro": "Boston",
+"url": "https://bandana.com/jobs/477712c8-5cb1-450e-938a-bccc1a204ee3",
+"posted": "2026-12-22",
+"sources": [
+"JSearch/Bandana"
+],
+"flags": [
+"🔐 클리어런스"
+],
+"remote": false,
+"first_seen": "2026-12-27",
+"last_seen": "2026-12-27",
+"group": "방산",
+"company_key": "RTX / Raytheon"
+},
+{
+"id": "seniorrfhardwarearchitectfornextgenwireless|qualcomm|sandiego",
+"title": "Senior RF Hardware Architect for Next-Gen Wireless",
+"company": "Qualcomm",
+"location": "San Diego, CA",
+"metro": "San Diego",
+"url": "https://us.trabajo.org/job-2283-b26b17c64672d1d8243db77ba45634b7",
+"posted": "2026-12-22",
+"sources": [
+"JSearch/Trabajo.org"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-27",
+"last_seen": "2026-12-27",
+"group": "RF·통신",
+"company_key": "Qualcomm"
+},
+{
+"id": "radiofrequencyengineer|globalconnec|sfbayarea",
+"title": "Radio Frequency Engineer",
+"company": "Global Connect Technologies",
+"location": "Newark, CA",
+"metro": "SF Bay Area",
+"url": "https://www.linkedin.com/jobs/view/radio-frequency-engineer-at-global-connect-technologies-4504896264",
+"posted": "2026-12-21",
+"sources": [
+"JSearch/LinkedIn"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-27",
+"last_seen": "2026-12-27",
+"group": "",
+"company_key": null
+},
+{
+"id": "seniorrfcommunicationsengineercleared|nathankunes|sandiego",
+"title": "Senior RF Communications Engineer (CLEARED)",
+"company": "Nathan Kunes Inc",
+"location": "San Diego, CA",
+"metro": "San Diego",
+"url": "https://www.indeed.com/viewjob?jk=616a492918875d32",
+"posted": "2026-12-21",
+"sources": [
+"JSearch/Indeed"
+],
+"flags": [
+"🔐 클리어런스"
+],
+"remote": false,
+"first_seen": "2026-12-27",
+"last_seen": "2026-12-27",
+"group": "",
+"company_key": null
+},
+{
+"id": "rfcellulartransceivervalidationengineer|apple|sandiego",
+"title": "RF Cellular Transceiver Validation Engineer",
+"company": "Apple",
+"location": "San Diego, CA",
+"metro": "San Diego",
+"url": "https://jobs.community.kaplan.com/job/rf-cellular-transceiver-validation-engineer-san-diego-ca-a26e23618c662301f72241bbe095edb3b",
+"posted": "2026-12-21",
+"sources": [
+"JSearch/Kaplan Community Career Center"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-27",
+"last_seen": "2026-12-27",
+"group": "RF·통신",
+"company_key": "Apple"
+},
+{
+"id": "seniorlink22rfcomsecengineeringlead980|aphantic|sandiego",
+"title": "Senior Link 22 RF & COMSEC Engineering Lead | 9/80",
+"company": "Aphantic",
+"location": "San Diego, CA",
+"metro": "San Diego",
+"url": "https://www.jobleads.com/us/job/senior-link-22-rf-comsec-engineering-lead-9-80--san-diego--edc6d67c3b408bd0cd6c9c89bbbda9110",
+"posted": "2026-12-20",
+"sources": [
+"JSearch/JobLeads"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-27",
+"last_seen": "2026-12-27",
+"group": "",
+"company_key": null
+},
+{
+"id": "npiengineeradvancedrfsystemsproductionlaunch|energyjoblin|sandiego",
+"title": "NPI Engineer, Advanced RF Systems & Production Launch",
+"company": "Energy Jobline ZR",
+"location": "San Diego, CA",
+"metro": "San Diego",
+"url": "https://www.jobleads.com/us/job/npi-engineer-advanced-rf-systems-production-launch--san-diego--eb78955e68a37a871f8aaa01376476a3a",
+"posted": "2026-12-20",
+"sources": [
+"JSearch/JobLeads"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-27",
+"last_seen": "2026-12-27",
+"group": "",
+"company_key": null
+},
+{
+"id": "operationsprogrammanager4advancedelectronicwarfaresolutions|baesystems|boston",
+"title": "Operations Program Manager 4, Advanced Electronic Warfare Solutions",
+"company": "BAE Systems",
+"location": "Nashua, New Hampshire",
+"metro": "Boston",
+"url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?PageType=JobDetails&partnerid=25771&siteid=5403&jobid=306668",
+"posted": "2026-12-02",
+"sources": [
+"회사/phenom"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-27",
+"last_seen": "2026-12-27",
+"group": "방산",
+"company_key": "BAE Systems"
+},
+{
+"id": "ewoperationsengineeringdirector|baesystems|boston",
+"title": "EW Operations Engineering Director",
+"company": "BAE Systems",
+"location": "Nashua, New Hampshire",
+"metro": "Boston",
+"url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?PageType=JobDetails&partnerid=25771&siteid=5403&jobid=306938",
+"posted": "2026-12-02",
+"sources": [
+"회사/phenom"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-27",
+"last_seen": "2026-12-27",
+"group": "방산",
+"company_key": "BAE Systems"
+},
+{
+"id": "seniorsystemsengineersurveillanceradaronsite|rtxraytheon|boston",
+"title": "Senior Systems Engineer - Surveillance Radar (Onsite)",
+"company": "RTX / Raytheon",
+"location": "marlborough, Massachusetts",
+"metro": "Boston",
+"url": "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-MA-MARLBOROUGH-MA3--1001-Boston-Post-Rd--BLDG-3/Senior-Systems-Engineer---Surveillance-Radar--Onsite-_01884539/apply",
+"posted": "2026-10-26",
+"sources": [
+"회사/phenom"
+],
+"flags": [],
+"remote": false,
+"first_seen": "2026-12-27",
+"last_seen": "2026-12-27",
+"group": "방산",
+"company_key": "RTX / Raytheon"
+},
 {
 "id": "atcspecialistandradarinstallsupport|saic|washingtondc",
 "title": "ATC Specialist and Radar Install Support",
@@ -15,7 +481,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-25",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "SAIC"
 },
@@ -35,7 +501,7 @@
 ],
 "remote": false,
 "first_seen": "2026-12-24",
-"last_seen": "2026-12-24",
+"last_seen": "2026-12-27",
 "group": "",
 "company_key": null
 },
@@ -53,7 +519,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-24",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "",
 "company_key": null
 },
@@ -71,7 +537,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-24",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "",
 "company_key": null
 },
@@ -89,7 +555,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-24",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Amentum"
 },
@@ -107,7 +573,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-24",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Amentum"
 },
@@ -144,7 +610,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-24",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "STR"
 },
@@ -200,7 +666,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-24",
-"last_seen": "2026-12-24",
+"last_seen": "2026-12-27",
 "group": "",
 "company_key": null
 },
@@ -310,7 +776,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-23",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "연구소",
 "company_key": "The Aerospace Corporation"
 },
@@ -328,7 +794,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-23",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Amentum"
 },
@@ -366,7 +832,7 @@
 ],
 "remote": false,
 "first_seen": "2026-12-23",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "",
 "company_key": null
 },
@@ -386,7 +852,7 @@
 ],
 "remote": false,
 "first_seen": "2026-12-23",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "RTX / Raytheon"
 },
@@ -404,7 +870,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-23",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "CACI"
 },
@@ -422,7 +888,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-23",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "연구소",
 "company_key": "The Aerospace Corporation"
 },
@@ -440,7 +906,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-23",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Lockheed Martin"
 },
@@ -458,7 +924,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-23",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "CACI"
 },
@@ -477,7 +943,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-23",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "RF·통신",
 "company_key": "SpaceX"
 },
@@ -495,7 +961,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-23",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "BAE Systems"
 },
@@ -641,7 +1107,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "STR"
 },
@@ -680,7 +1146,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-21",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "BAE Systems"
 },
@@ -717,7 +1183,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-21",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Lockheed Martin"
 },
@@ -845,7 +1311,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "BAE Systems"
 },
@@ -865,7 +1331,7 @@
 ],
 "remote": false,
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "RTX / Raytheon"
 },
@@ -937,7 +1403,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-19",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "RF·통신",
 "company_key": "Apple"
 },
@@ -955,7 +1421,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-19",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "RF·통신",
 "company_key": "Apple"
 },
@@ -1017,17 +1483,18 @@
 "id": "emiemcengineerisignonbonus5k|baesystems|boston",
 "title": "EMI/EMC Engineer I - SIGN-ON BONUS $5k",
 "company": "BAE Systems",
-"location": "Nashua, Hillsborough County, New Hampshire",
+"location": "Nashua, New Hampshire",
 "metro": "Boston",
-"url": "https://www.adzuna.com/details/6009589299?utm_medium=api&utm_source=d677d981",
+"url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?PageType=JobDetails&partnerid=25771&siteid=5403&jobid=306500",
 "posted": "2026-12-18",
 "sources": [
-"Adzuna"
+"Adzuna",
+"회사/phenom"
 ],
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-18",
-"last_seen": "2026-12-20",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "BAE Systems"
 },
@@ -1065,7 +1532,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-18",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "RF·통신",
 "company_key": "Apple"
 },
@@ -1340,7 +1807,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-17",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Amentum"
 },
@@ -1378,7 +1845,7 @@
 ],
 "remote": false,
 "first_seen": "2026-12-17",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "RTX / Raytheon"
 },
@@ -1414,7 +1881,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-17",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "BAE Systems"
 },
@@ -1432,7 +1899,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-17",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Booz Allen Hamilton"
 },
@@ -1472,7 +1939,7 @@
 ],
 "remote": false,
 "first_seen": "2026-12-17",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "RTX / Raytheon"
 },
@@ -1492,7 +1959,7 @@
 ],
 "remote": false,
 "first_seen": "2026-12-17",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "RTX / Raytheon"
 },
@@ -1546,7 +2013,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-16",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Amentum"
 },
@@ -1564,7 +2031,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-16",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Northrop Grumman"
 },
@@ -1618,7 +2085,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-16",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "BAE Systems"
 },
@@ -1637,7 +2104,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-16",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Northrop Grumman"
 },
@@ -1709,7 +2176,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-16",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Leidos"
 },
@@ -1800,7 +2267,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-15",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Northrop Grumman"
 },
@@ -2169,7 +2636,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-14",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "SAIC"
 },
@@ -2187,7 +2654,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-14",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "RF·통신",
 "company_key": "Apple"
 },
@@ -2496,7 +2963,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-12",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "STR"
 },
@@ -2515,7 +2982,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-12",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "STR"
 },
@@ -2649,7 +3116,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-12",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "RF·통신",
 "company_key": "Qualcomm"
 },
@@ -2739,7 +3206,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-12",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "연구소",
 "company_key": "MIT Lincoln Laboratory"
 },
@@ -2812,7 +3279,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-11",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Northrop Grumman"
 },
@@ -2906,7 +3373,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-11",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "연구소",
 "company_key": "MITRE"
 },
@@ -3055,7 +3522,7 @@
 ],
 "remote": false,
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Leidos"
 },
@@ -3074,7 +3541,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Leidos"
 },
@@ -3111,7 +3578,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "HawkEye 360"
 },
@@ -3129,7 +3596,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Anduril"
 },
@@ -3239,7 +3706,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "BAE Systems"
 },
@@ -3257,7 +3724,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "연구소",
 "company_key": "MITRE"
 },
@@ -3312,7 +3779,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-08",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "연구소",
 "company_key": "MIT Lincoln Laboratory"
 },
@@ -3389,7 +3856,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-08",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Lockheed Martin"
 },
@@ -3408,7 +3875,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-08",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "연구소",
 "company_key": "MIT Lincoln Laboratory"
 },
@@ -3427,7 +3894,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-08",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "연구소",
 "company_key": "MIT Lincoln Laboratory"
 },
@@ -4056,7 +4523,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-05",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Leidos"
 },
@@ -4314,7 +4781,7 @@
 ],
 "remote": false,
 "first_seen": "2026-12-04",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Lockheed Martin"
 },
@@ -4332,7 +4799,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-03",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "RF·통신",
 "company_key": "Apple"
 },
@@ -4369,7 +4836,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-03",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Northrop Grumman"
 },
@@ -4648,7 +5115,7 @@
 ],
 "remote": false,
 "first_seen": "2026-12-02",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "HII Mission Technologies"
 },
@@ -4666,7 +5133,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-02",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "RF·통신",
 "company_key": "Qualcomm"
 },
@@ -4810,7 +5277,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-01",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "CACI"
 },
@@ -4828,7 +5295,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-01",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Skydio"
 },
@@ -4846,7 +5313,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-01",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "RF·통신",
 "company_key": "SpaceX"
 },
@@ -4864,7 +5331,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-01",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "RF·통신",
 "company_key": "SpaceX"
 },
@@ -4882,7 +5349,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-12-01",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Leonardo DRS"
 },
@@ -5335,19 +5802,20 @@
 "id": "systemsengineeriisurveillanceradaronsite|rtxraytheon|boston",
 "title": "Systems Engineer II - Surveillance Radar (Onsite)",
 "company": "RTX / Raytheon",
-"location": "Marlborough, Middlesex County, Massachusetts",
+"location": "marlborough, Massachusetts",
 "metro": "Boston",
-"url": "https://www.adzuna.com/details/5979973066?utm_medium=api&utm_source=d677d981",
+"url": "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-MA-MARLBOROUGH-MA3--1001-Boston-Post-Rd--BLDG-3/Systems-Engineer-II---Surveillance-Radar--Onsite-_01884549/apply",
 "posted": "2026-11-26",
 "sources": [
-"Adzuna"
+"Adzuna",
+"회사/phenom"
 ],
 "flags": [
 "🔐 클리어런스"
 ],
 "remote": false,
 "first_seen": "2026-11-26",
-"last_seen": "2026-11-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "RTX / Raytheon"
 },
@@ -5383,7 +5851,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "RF·통신",
 "company_key": "Apple"
 },
@@ -5419,7 +5887,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Northrop Grumman"
 },
@@ -5437,7 +5905,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-11-26",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Northrop Grumman"
 },
@@ -5622,7 +6090,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-11-25",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Leidos"
 },
@@ -5715,7 +6183,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-11-25",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "RF·통신",
 "company_key": "Qualcomm"
 },
@@ -5795,7 +6263,7 @@
 ],
 "remote": false,
 "first_seen": "2026-11-25",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "SAIC"
 },
@@ -6091,7 +6559,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "HII Mission Technologies"
 },
@@ -6110,7 +6578,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "CACI"
 },
@@ -6128,7 +6596,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-11-24",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Anduril"
 },
@@ -6241,7 +6709,7 @@
 ],
 "remote": false,
 "first_seen": "2026-11-23",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "",
 "company_key": null
 },
@@ -6260,7 +6728,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-11-23",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Northrop Grumman"
 },
@@ -6279,7 +6747,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-11-23",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Northrop Grumman"
 },
@@ -6532,12 +7000,13 @@
 "url": "https://us.trabajo.org/job-2283-1caff76c0114ed92dae80017eb472ac5",
 "posted": "2026-11-15",
 "sources": [
+"JSearch/Learn4Good",
 "JSearch/Trabajo.org"
 ],
 "flags": [],
 "remote": false,
 "first_seen": "2026-11-22",
-"last_seen": "2026-11-22",
+"last_seen": "2026-12-27",
 "group": "",
 "company_key": null
 },
@@ -6791,7 +7260,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-11-20",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Northrop Grumman"
 },
@@ -7032,7 +7501,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-11-19",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "RF·통신",
 "company_key": "Apple"
 },
@@ -7071,7 +7540,7 @@
 ],
 "remote": false,
 "first_seen": "2026-11-19",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Northrop Grumman"
 },
@@ -7089,7 +7558,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-11-19",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "STR"
 },
@@ -7107,7 +7576,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-11-19",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "STR"
 },
@@ -7163,7 +7632,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-11-19",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "HawkEye 360"
 },
@@ -7453,7 +7922,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-11-18",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "STR"
 },
@@ -7471,7 +7940,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-11-18",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "STR"
 },
@@ -7507,7 +7976,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-11-18",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "연구소",
 "company_key": "MIT Lincoln Laboratory"
 },
@@ -7525,7 +7994,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-11-18",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "연구소",
 "company_key": "MIT Lincoln Laboratory"
 },
@@ -7533,19 +8002,20 @@
 "id": "principalmmicdesignengineer|baesystems|boston",
 "title": "Principal MMIC Design Engineer with Security Clearance",
 "company": "BAE Systems",
-"location": "Nashua, Hillsborough County, New Hampshire",
+"location": "Nashua, New Hampshire",
 "metro": "Boston",
-"url": "https://www.adzuna.com/land/ad/5969307556?se=cBMzvr7i8RGvetEb-95Ieg&utm_medium=api&utm_source=d677d981&v=F3AEBD252F8A6AB9340221F3E2BBA0772068BA26",
+"url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?PageType=JobDetails&partnerid=25771&siteid=5403&jobid=306409",
 "posted": "2026-11-17",
 "sources": [
-"Adzuna"
+"Adzuna",
+"회사/phenom"
 ],
 "flags": [
 "🔐 클리어런스"
 ],
 "remote": false,
 "first_seen": "2026-11-17",
-"last_seen": "2026-12-02",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "BAE Systems"
 },
@@ -7680,7 +8150,7 @@
 ],
 "remote": false,
 "first_seen": "2026-11-16",
-"last_seen": "2026-12-19",
+"last_seen": "2026-12-27",
 "group": "",
 "company_key": null
 },
@@ -7698,7 +8168,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-11-16",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "RF·통신",
 "company_key": "Apple"
 },
@@ -7960,7 +8430,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-11-15",
-"last_seen": "2026-12-13",
+"last_seen": "2026-12-27",
 "group": "RF·통신",
 "company_key": "Amazon"
 },
@@ -9210,7 +9680,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-11-13",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "연구소",
 "company_key": "MITRE"
 },
@@ -9452,7 +9922,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-11-11",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Northrop Grumman"
 },
@@ -9471,7 +9941,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-11-11",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Northrop Grumman"
 },
@@ -9491,7 +9961,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-11-11",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Northrop Grumman"
 },
@@ -9511,7 +9981,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-11-11",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Northrop Grumman"
 },
@@ -9525,6 +9995,7 @@
 "posted": "2026-11-11",
 "sources": [
 "JSearch/Indeed",
+"JSearch/Learn4Good",
 "회사/greenhouse"
 ],
 "flags": [
@@ -9532,7 +10003,7 @@
 ],
 "remote": false,
 "first_seen": "2026-11-11",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "STR"
 },
@@ -10160,12 +10631,13 @@
 "url": "https://www.jobleads.com/us/job/senior-rf-mmwave-validation-engineer-lab-lead--san-diego--e050a54b1393745b84fcd2c5f98205d25",
 "posted": "2026-11-03",
 "sources": [
-"JSearch/JobLeads"
+"JSearch/JobLeads",
+"JSearch/Learn4Good"
 ],
 "flags": [],
 "remote": false,
 "first_seen": "2026-11-10",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-27",
 "group": "",
 "company_key": null
 },
@@ -10203,7 +10675,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-11-10",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "HII Mission Technologies"
 },
@@ -10222,7 +10694,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-11-10",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Northrop Grumman"
 },
@@ -10241,7 +10713,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-11-10",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Northrop Grumman"
 },
@@ -10743,7 +11215,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-11-07",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "CACI"
 },
@@ -10840,7 +11312,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-11-07",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "RF·통신",
 "company_key": "Apple"
 },
@@ -11235,7 +11707,7 @@
 ],
 "remote": false,
 "first_seen": "2026-11-05",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "STR"
 },
@@ -12816,7 +13288,7 @@
 ],
 "remote": false,
 "first_seen": "2026-10-30",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Leidos"
 },
@@ -12891,7 +13363,7 @@
 ],
 "remote": false,
 "first_seen": "2026-10-30",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Lockheed Martin"
 },
@@ -12947,7 +13419,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-10-30",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "RF·통신",
 "company_key": "Qualcomm"
 },
@@ -13135,7 +13607,7 @@
 ],
 "remote": false,
 "first_seen": "2026-10-29",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Leidos"
 },
@@ -13420,7 +13892,7 @@
 ],
 "remote": false,
 "first_seen": "2026-10-28",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "CACI"
 },
@@ -13499,30 +13971,12 @@
 "company_key": "Lockheed Martin"
 },
 {
-"id": "antennaengineernewwirelesstechnology|capitalsearc|washingtondc",
-"title": "Antenna Engineer-New Wireless Technology",
-"company": "Capital Search Group",
-"location": "Alexandria, VA",
-"metro": "Washington DC",
-"url": "https://www.linkedin.com/jobs/view/antenna-engineer-new-wireless-technology-at-capital-search-group-4478627672",
-"posted": "2026-10-26",
-"sources": [
-"JSearch/LinkedIn"
-],
-"flags": [],
-"remote": false,
-"first_seen": "2026-10-27",
-"last_seen": "2026-10-27",
-"group": "",
-"company_key": null
-},
-{
 "id": "airdefenseelectronicwarfareanalystjourneyman|caci|washingtondc",
 "title": "Air Defense Electronic Warfare Analyst (Journeyman)",
 "company": "CACI",
 "location": "Aberdeen Proving Ground, MD",
 "metro": "Washington DC",
-"url": "https://caci.eightfold.ai/careers/job/1443154772866",
+"url": "https://caci.eightfold.ai/careers/job/1443154168854",
 "posted": "2026-10-26",
 "sources": [
 "회사/eightfold"
@@ -13530,7 +13984,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-10-27",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "CACI"
 },
@@ -13548,7 +14002,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-10-27",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "RF·통신",
 "company_key": "Qualcomm"
 },
@@ -13627,7 +14081,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-10-26",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Northrop Grumman"
 },
@@ -13648,7 +14102,7 @@
 ],
 "remote": false,
 "first_seen": "2026-10-26",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "CACI"
 },
@@ -13764,24 +14218,6 @@
 "company_key": null
 },
 {
-"id": "rfpackagingdesignengineermmwaveicsaidriven|amazon|sandiego",
-"title": "RF Packaging Design Engineer - mm-Wave ICs & AI-Driven",
-"company": "Amazon",
-"location": "San Diego, CA",
-"metro": "San Diego",
-"url": "https://www.jobleads.com/us/job/rf-packaging-design-engineer-mm-wave-ics-ai-driven--san-diego--e30cf5085e39d42dc3217e173b15e8667",
-"posted": "2026-10-21",
-"sources": [
-"JSearch/JobLeads"
-],
-"flags": [],
-"remote": false,
-"first_seen": "2026-10-26",
-"last_seen": "2026-10-27",
-"group": "RF·통신",
-"company_key": "Amazon"
-},
-{
 "id": "electronicwarfareewradiofrequencyrftestevaluationteengineer|envisioneeri|washingtondc",
 "title": "Electronic Warfare (EW) Radio Frequency (RF) Test & Evaluation (T&E) Engineer",
 "company": "Envisioneering, Inc",
@@ -13836,7 +14272,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-10-26",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Northrop Grumman"
 },
@@ -13877,60 +14313,6 @@
 "company_key": "Apple"
 },
 {
-"id": "strategicaccountmanagermmwaverficbeamformerics|cybercoders|boston",
-"title": "Strategic Account Manager - mmWave RFIC & Beamformer ICs",
-"company": "CyberCoders",
-"location": "South Boston, Suffolk County, Massachusetts",
-"metro": "Boston",
-"url": "https://www.adzuna.com/details/5940577372?utm_medium=api&utm_source=d677d981",
-"posted": "2026-10-24",
-"sources": [
-"Adzuna"
-],
-"flags": [],
-"remote": false,
-"first_seen": "2026-10-25",
-"last_seen": "2026-10-27",
-"group": "",
-"company_key": null
-},
-{
-"id": "rfengineer|integrationi|washingtondc",
-"title": "RF Engineer",
-"company": "Integration Innovation, Inc.",
-"location": "Washington, D.C., US",
-"metro": "Washington DC",
-"url": "https://www.adzuna.com/details/5940584984?utm_medium=api&utm_source=d677d981",
-"posted": "2026-10-24",
-"sources": [
-"Adzuna"
-],
-"flags": [],
-"remote": false,
-"first_seen": "2026-10-25",
-"last_seen": "2026-10-27",
-"group": "",
-"company_key": null
-},
-{
-"id": "seniorradarsystemsengineersignonbonus|integrationi|washingtondc",
-"title": "Senior Radar Systems Engineer *SIGN-ON BONUS*",
-"company": "Integration Innovation, Inc.",
-"location": "Washington, D.C., US",
-"metro": "Washington DC",
-"url": "https://www.adzuna.com/details/5940584985?utm_medium=api&utm_source=d677d981",
-"posted": "2026-10-24",
-"sources": [
-"Adzuna"
-],
-"flags": [],
-"remote": false,
-"first_seen": "2026-10-25",
-"last_seen": "2026-10-27",
-"group": "",
-"company_key": null
-},
-{
 "id": "juniorradiofrequencyrfengineerspectrumengineer|leidos|washingtondc",
 "title": "Junior Radio Frequency (RF) Engineer/Spectrum Engineer",
 "company": "Leidos",
@@ -13953,24 +14335,6 @@
 "last_seen": "2026-12-03",
 "group": "방산",
 "company_key": "Leidos"
-},
-{
-"id": "rfengineer|btssoftwares|washingtondc",
-"title": "RF Engineer",
-"company": "BTS Software Solutions",
-"location": "Aberdeen, Harford County, Maryland",
-"metro": "Washington DC",
-"url": "https://www.adzuna.com/details/5940499909?utm_medium=api&utm_source=d677d981",
-"posted": "2026-10-24",
-"sources": [
-"Adzuna"
-],
-"flags": [],
-"remote": false,
-"first_seen": "2026-10-24",
-"last_seen": "2026-10-27",
-"group": "",
-"company_key": null
 },
 {
 "id": "radiofrequencyhardwareengineerdoordashair|doordash|sfbayarea",
@@ -14062,7 +14426,7 @@
 ],
 "remote": false,
 "first_seen": "2026-10-23",
-"last_seen": "2026-12-15",
+"last_seen": "2026-12-27",
 "group": "RF·통신",
 "company_key": "Amazon"
 },
@@ -14354,7 +14718,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-10-21",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Northrop Grumman"
 },
@@ -14436,7 +14800,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-10-21",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "HawkEye 360"
 },
@@ -14454,7 +14818,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-10-21",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "RF·통신",
 "company_key": "Qualcomm"
 },
@@ -14472,7 +14836,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-10-21",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "RF·통신",
 "company_key": "Qualcomm"
 },
@@ -14491,7 +14855,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-10-21",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "RF·통신",
 "company_key": "Apple"
 },
@@ -14607,7 +14971,7 @@
 ],
 "remote": false,
 "first_seen": "2026-10-19",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "",
 "company_key": null
 },
@@ -14650,7 +15014,7 @@
 ],
 "remote": false,
 "first_seen": "2026-10-19",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Northrop Grumman"
 },
@@ -14671,7 +15035,7 @@
 ],
 "remote": false,
 "first_seen": "2026-10-19",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "HII Mission Technologies"
 },
@@ -14839,7 +15203,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-10-17",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Leonardo DRS"
 },
@@ -15010,7 +15374,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-10-15",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Leonardo DRS"
 },
@@ -15046,7 +15410,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-10-15",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "RF·통신",
 "company_key": "Qualcomm"
 },
@@ -15065,7 +15429,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-10-15",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "RF·통신",
 "company_key": "SpaceX"
 },
@@ -15084,7 +15448,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-10-15",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "RF·통신",
 "company_key": "SpaceX"
 },
@@ -15127,7 +15491,7 @@
 ],
 "remote": false,
 "first_seen": "2026-10-14",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Northrop Grumman"
 },
@@ -15285,7 +15649,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-10-13",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "RF·통신",
 "company_key": "Qualcomm"
 },
@@ -15325,7 +15689,7 @@
 ],
 "remote": false,
 "first_seen": "2026-10-12",
-"last_seen": "2026-12-14",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "RTX / Raytheon"
 },
@@ -15387,7 +15751,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-10-12",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Leonardo DRS"
 },
@@ -15405,7 +15769,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-10-12",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "HII Mission Technologies"
 },
@@ -15465,7 +15829,7 @@
 ],
 "remote": false,
 "first_seen": "2026-10-11",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "L3Harris"
 },
@@ -15731,7 +16095,7 @@
 ],
 "remote": false,
 "first_seen": "2026-10-09",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Lockheed Martin"
 },
@@ -15830,7 +16194,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-10-08",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Lockheed Martin"
 },
@@ -15852,7 +16216,7 @@
 ],
 "remote": false,
 "first_seen": "2026-10-08",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Northrop Grumman"
 },
@@ -15876,25 +16240,6 @@
 "last_seen": "2026-11-15",
 "group": "방산",
 "company_key": "Booz Allen Hamilton"
-},
-{
-"id": "seniorrfphasedarrayengineeraerospace|evona|sfbayarea",
-"title": "Senior RF & Phased Array Engineer – Aerospace",
-"company": "EVONA",
-"location": "San Francisco, CA",
-"metro": "SF Bay Area",
-"url": "https://www.linkedin.com/jobs/view/senior-rf-phased-array-engineer-%E2%80%93-aerospace-at-evona-4473642508",
-"posted": "2026-10-05",
-"sources": [
-"JSearch/JobLeads",
-"JSearch/LinkedIn"
-],
-"flags": [],
-"remote": false,
-"first_seen": "2026-10-08",
-"last_seen": "2026-10-27",
-"group": "",
-"company_key": null
 },
 {
 "id": "seniorrfengineer|integrationi|washingtondc",
@@ -16099,7 +16444,7 @@
 ],
 "remote": false,
 "first_seen": "2026-10-07",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Northrop Grumman"
 },
@@ -16128,7 +16473,7 @@
 "company": "CACI",
 "location": "Aberdeen Proving Ground, MD",
 "metro": "Washington DC",
-"url": "https://caci.eightfold.ai/careers/job/1443154359259",
+"url": "https://caci.eightfold.ai/careers/job/1443153838927",
 "posted": "2026-10-06",
 "sources": [
 "회사/eightfold"
@@ -16136,7 +16481,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-10-07",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "CACI"
 },
@@ -16154,7 +16499,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-10-07",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Leonardo DRS"
 },
@@ -16175,7 +16520,7 @@
 ],
 "remote": false,
 "first_seen": "2026-10-06",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Amentum"
 },
@@ -16293,7 +16638,7 @@
 ],
 "remote": false,
 "first_seen": "2026-10-06",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Northrop Grumman"
 },
@@ -16311,7 +16656,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-10-06",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "CACI"
 },
@@ -16321,7 +16666,7 @@
 "company": "Lockheed Martin",
 "location": "Hanover, MD",
 "metro": "Washington DC",
-"url": "https://lockheedmartin.eightfold.ai/careers/job/996477183744",
+"url": "https://lockheedmartin.eightfold.ai/careers/job/996477184490",
 "posted": "2026-10-05",
 "sources": [
 "회사/eightfold"
@@ -16329,7 +16674,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-10-06",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Lockheed Martin"
 },
@@ -16347,7 +16692,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-10-06",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Lockheed Martin"
 },
@@ -16365,7 +16710,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-10-06",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Lockheed Martin"
 },
@@ -16405,7 +16750,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-10-06",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "RF·통신",
 "company_key": "Qualcomm"
 },
@@ -16445,24 +16790,6 @@
 "last_seen": "2026-11-07",
 "group": "방산",
 "company_key": "L3Harris"
-},
-{
-"id": "rfengineer|boost|washingtondc",
-"title": "RF Engineer",
-"company": "Boost",
-"location": "Patuxent River, Prince George's County, Maryland",
-"metro": "Washington DC",
-"url": "https://www.adzuna.com/details/5909987791?utm_medium=api&utm_source=d677d981",
-"posted": "2026-10-03",
-"sources": [
-"Adzuna"
-],
-"flags": [],
-"remote": false,
-"first_seen": "2026-10-03",
-"last_seen": "2026-10-27",
-"group": "",
-"company_key": null
 },
 {
 "id": "radarsystemsengineer|saic|washingtondc",
@@ -16592,7 +16919,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-10-02",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "RF·통신",
 "company_key": "Qualcomm"
 },
@@ -16613,7 +16940,7 @@
 ],
 "remote": false,
 "first_seen": "2026-10-02",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Lockheed Martin"
 },
@@ -16861,7 +17188,7 @@
 ],
 "remote": false,
 "first_seen": "2026-09-29",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "STR"
 },
@@ -17006,7 +17333,7 @@
 ],
 "remote": false,
 "first_seen": "2026-09-28",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Northrop Grumman"
 },
@@ -17028,7 +17355,7 @@
 ],
 "remote": false,
 "first_seen": "2026-09-28",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Northrop Grumman"
 },
@@ -17107,7 +17434,7 @@
 ],
 "remote": false,
 "first_seen": "2026-09-27",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "BAE Systems"
 },
@@ -17201,7 +17528,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-26",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "",
 "company_key": null
 },
@@ -17219,7 +17546,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-26",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "CACI"
 },
@@ -17274,7 +17601,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-25",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "RF·통신",
 "company_key": "Apple"
 },
@@ -17336,7 +17663,7 @@
 ],
 "remote": false,
 "first_seen": "2026-09-25",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "RF·통신",
 "company_key": "Astranis"
 },
@@ -17452,7 +17779,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-24",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Leonardo DRS"
 },
@@ -17532,7 +17859,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-23",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Northrop Grumman"
 },
@@ -17551,7 +17878,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-23",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "RF·통신",
 "company_key": "Qualcomm"
 },
@@ -17632,7 +17959,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-22",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "STR"
 },
@@ -17650,7 +17977,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-22",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "STR"
 },
@@ -17692,7 +18019,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-22",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Northrop Grumman"
 },
@@ -17754,7 +18081,7 @@
 ],
 "remote": false,
 "first_seen": "2026-09-21",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Lockheed Martin"
 },
@@ -17795,7 +18122,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-21",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Northrop Grumman"
 },
@@ -18050,7 +18377,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-19",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "RF·통신",
 "company_key": "Qualcomm"
 },
@@ -18068,7 +18395,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-19",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "RF·통신",
 "company_key": "Qualcomm"
 },
@@ -18086,7 +18413,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-19",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "RF·통신",
 "company_key": "Qualcomm"
 },
@@ -18104,7 +18431,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-19",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "RF·통신",
 "company_key": "Qualcomm"
 },
@@ -18162,7 +18489,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-19",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "RF·통신",
 "company_key": "Qualcomm"
 },
@@ -18198,7 +18525,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-19",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "RF·통신",
 "company_key": "Qualcomm"
 },
@@ -18216,7 +18543,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-19",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "RF·통신",
 "company_key": "Qualcomm"
 },
@@ -18234,7 +18561,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-19",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "RF·통신",
 "company_key": "Qualcomm"
 },
@@ -18361,7 +18688,7 @@
 ],
 "remote": false,
 "first_seen": "2026-09-18",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Lockheed Martin"
 },
@@ -18419,7 +18746,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-17",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "연구소",
 "company_key": "MIT Lincoln Laboratory"
 },
@@ -18438,7 +18765,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-17",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "연구소",
 "company_key": "MIT Lincoln Laboratory"
 },
@@ -18482,7 +18809,7 @@
 ],
 "remote": false,
 "first_seen": "2026-09-17",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "company_key": "HII Mission Technologies",
 "group": "방산"
 },
@@ -18505,7 +18832,7 @@
 ],
 "remote": false,
 "first_seen": "2026-09-17",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "연구소",
 "company_key": "MIT Lincoln Laboratory"
 },
@@ -18542,7 +18869,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-17",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "HawkEye 360"
 },
@@ -18605,7 +18932,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-17",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "RF·통신",
 "company_key": "SpaceX"
 },
@@ -18649,7 +18976,7 @@
 ],
 "remote": false,
 "first_seen": "2026-09-17",
-"last_seen": "2026-12-14",
+"last_seen": "2026-12-27",
 "company_key": "RTX / Raytheon",
 "group": "방산"
 },
@@ -18755,7 +19082,7 @@
 ],
 "remote": false,
 "first_seen": "2026-09-17",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Northrop Grumman"
 },
@@ -18773,7 +19100,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-17",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Leonardo DRS"
 },
@@ -18835,7 +19162,7 @@
 ],
 "remote": false,
 "first_seen": "2026-09-17",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Amentum"
 },
@@ -18857,7 +19184,7 @@
 ],
 "remote": false,
 "first_seen": "2026-09-17",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Amentum"
 },
@@ -18990,7 +19317,7 @@
 ],
 "remote": false,
 "first_seen": "2026-09-17",
-"last_seen": "2026-12-14",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "RTX / Raytheon"
 },
@@ -19030,7 +19357,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-17",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "STR"
 },
@@ -19051,7 +19378,7 @@
 ],
 "remote": false,
 "first_seen": "2026-09-17",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "STR"
 },
@@ -19072,7 +19399,7 @@
 ],
 "remote": false,
 "first_seen": "2026-09-17",
-"last_seen": "2026-12-21",
+"last_seen": "2026-12-27",
 "group": "",
 "company_key": null
 },
@@ -19237,7 +19564,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-17",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "CACI"
 },
@@ -19266,7 +19593,7 @@
 ],
 "remote": false,
 "first_seen": "2026-09-17",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "RTX / Raytheon"
 },
@@ -19329,7 +19656,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-17",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Skydio"
 },
@@ -19350,7 +19677,7 @@
 ],
 "remote": false,
 "first_seen": "2026-09-17",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "CACI"
 },
@@ -19373,7 +19700,7 @@
 ],
 "remote": false,
 "first_seen": "2026-09-17",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "company_key": "STR",
 "group": "방산"
 },
@@ -19494,7 +19821,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-17",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "company_key": "Lockheed Martin",
 "group": "방산"
 },
@@ -19763,7 +20090,7 @@
 ],
 "remote": false,
 "first_seen": "2026-09-17",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "company_key": "SES Space & Defense",
 "group": "방산"
 },
@@ -19873,7 +20200,7 @@
 ],
 "remote": false,
 "first_seen": "2026-09-17",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "RF·통신",
 "company_key": "SpaceX"
 },
@@ -19913,7 +20240,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-17",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "RF·통신",
 "company_key": "SpaceX"
 },
@@ -19933,7 +20260,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-17",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "RF·통신",
 "company_key": "SpaceX"
 },
@@ -19953,7 +20280,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-17",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "RF·통신",
 "company_key": "SpaceX"
 },
@@ -19973,7 +20300,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-17",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "RF·통신",
 "company_key": "SpaceX"
 },
@@ -20012,7 +20339,7 @@
 ],
 "remote": false,
 "first_seen": "2026-09-17",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "RF·통신",
 "company_key": "SpaceX"
 },
@@ -20031,7 +20358,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-17",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "RF·통신",
 "company_key": "SpaceX"
 },
@@ -20176,7 +20503,7 @@
 ],
 "remote": false,
 "first_seen": "2026-09-17",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "연구소",
 "company_key": "MITRE"
 },
@@ -20215,7 +20542,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-17",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Northrop Grumman"
 },
@@ -20235,7 +20562,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-17",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Northrop Grumman"
 },
@@ -20337,7 +20664,7 @@
 ],
 "remote": false,
 "first_seen": "2026-09-17",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "company_key": "Lockheed Martin",
 "group": "방산"
 },
@@ -20355,7 +20682,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-17",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Lockheed Martin"
 },
@@ -20397,7 +20724,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-17",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Northrop Grumman"
 },
@@ -20417,7 +20744,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-17",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Northrop Grumman"
 },
@@ -20483,7 +20810,7 @@
 ],
 "remote": false,
 "first_seen": "2026-09-17",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "company_key": "RTX / Raytheon",
 "group": "방산"
 },
@@ -20659,7 +20986,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-17",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Northrop Grumman"
 },
@@ -20678,7 +21005,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-17",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Northrop Grumman"
 },
@@ -20698,7 +21025,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-17",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Northrop Grumman"
 },
@@ -20718,7 +21045,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-17",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Northrop Grumman"
 },
@@ -20740,7 +21067,7 @@
 ],
 "remote": false,
 "first_seen": "2026-09-17",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Northrop Grumman"
 },
@@ -20885,7 +21212,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-17",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Lockheed Martin"
 },
@@ -20903,7 +21230,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-17",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Lockheed Martin"
 },
@@ -20924,7 +21251,7 @@
 ],
 "remote": false,
 "first_seen": "2026-09-17",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Lockheed Martin"
 },
@@ -20943,7 +21270,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-17",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Lockheed Martin"
 },
@@ -20961,7 +21288,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-17",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "RF·통신",
 "company_key": "Apple"
 },
@@ -20979,7 +21306,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-17",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "CACI"
 },
@@ -20997,28 +21324,9 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-17",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "HawkEye 360"
-},
-{
-"id": "testengineeraterf|qualcomm|sfbayarea",
-"title": "Test Engineer, ATE RF",
-"company": "Qualcomm",
-"location": "Santa Clara, California",
-"metro": "SF Bay Area",
-"url": "https://careers.qualcomm.com/careers/job/446721159311",
-"posted": "2026-07-02",
-"sources": [
-"JSearch/LinkedIn",
-"회사/eightfold"
-],
-"flags": [],
-"remote": false,
-"first_seen": "2026-09-17",
-"last_seen": "2026-10-27",
-"group": "RF·통신",
-"company_key": "Qualcomm"
 },
 {
 "id": "airdefenseelectronicwarfareanalystintermiediate|caci|washingtondc",
@@ -21034,7 +21342,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-17",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "CACI"
 },
@@ -21053,7 +21361,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-17",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Skydio"
 },
@@ -21071,7 +21379,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-17",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "연구소",
 "company_key": "Lawrence Livermore National Laboratory"
 },
@@ -21092,7 +21400,7 @@
 ],
 "remote": false,
 "first_seen": "2026-09-17",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "연구소",
 "company_key": "Lawrence Livermore National Laboratory"
 },
@@ -21110,7 +21418,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-17",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "방산",
 "company_key": "Skydio"
 },
@@ -21128,7 +21436,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-17",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "연구소",
 "company_key": "MIT Lincoln Laboratory"
 },
@@ -21146,7 +21454,7 @@
 "flags": [],
 "remote": false,
 "first_seen": "2026-09-17",
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "group": "연구소",
 "company_key": "MIT Lincoln Laboratory"
 }
